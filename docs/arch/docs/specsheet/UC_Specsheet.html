@@ -64,7 +64,7 @@
   <tr><td><b>Fieldbus controller</b></td><td>90 mm</td><td>Secure controller in two models — with Ethernet: 4 analog in, 6 digital in; without Ethernet: 6 analog in, 10 digital in, 2 extra outputs — both with 6 relays (10 A, AC or DC, fused) and 4 high-side 24 V outputs; motor-control card as an option, isolated RS-485 and CAN-FD, and data logging. The processor sits on a plug-in card, so it can be upgraded without changing the rest.</td><td>IO controller, data logger, Modbus gateway</td></tr>
   <tr><td><b>4G module</b></td><td>45 mm</td><td>Low-cost 4G LTE (Cat 1) uplink with GSM fallback and built-in GPS</td><td>Compact 4G modem node</td></tr>
   <tr><td><b>Wi-Fi + Bluetooth module</b></td><td>45 mm</td><td>Wi-Fi 6 uplink, Bluetooth LE for app-based setup, Thread / Zigbee capable radio; 6 digital in, 4 digital out, 4 analog in, RS-485 and CAN on board</td><td>Wi-Fi / Bluetooth IO node</td></tr>
-  <tr><td><b>LoRa module</b></td><td>45 mm</td><td>Long-range sub-GHz radio for private sensor networks over kilometres, with RS-485, 6 digital in, 4 analog in and 4 digital out on board</td><td>Remote LoRa IO node</td></tr>
+  <tr><td><b>LoRa module</b></td><td>45 mm</td><td>Long-range sub-GHz radio for private sensor networks over kilometres, with RS-485, 4 digital in, 2 analog in and 4 digital out on board</td><td>Remote LoRa IO node</td></tr>
   <tr><td><b>Power adapters</b></td><td>separate</td><td>Certified DIN-rail mains adapter for gateways; single modules run from any 5 V USB-C charger</td><td>—</td></tr>
 </table>
 
@@ -144,9 +144,9 @@
   <table>
     <tr><td class="k">Frequency</td><td>India 865–867 MHz; EU 868 MHz on the same hardware</td></tr>
     <tr><td class="k">Network</td><td>Private star network, with the gateway and nodes using the same module; LoRaWAN 1.0.4 Class A end device</td></tr>
-    <tr><td class="k">Node IO</td><td>RS-485 (Modbus RTU) + 6 digital in, 4 analog in and 4 low-power 24 V digital out, for sensors and meters at the remote site</td></tr>
+    <tr><td class="k">Node IO</td><td>RS-485 (Modbus RTU) + 4 digital in, 2 analog in and 4 low-power 24 V digital out, for sensors and meters at the remote site</td></tr>
     <tr><td class="k">Range and speed</td><td>Up to +22 dBm with an external antenna; adaptive data rate from ≈ 0.3 kbps at the longest range to ≈ 37–62 kbps at short range</td></tr>
-    <tr><td class="k">Radio</td><td>STM32WLE5 single-chip radio; low-µA sleep for battery operation<span class="star">*</span></td></tr>
+    <tr><td class="k">Radio</td><td>Pre-certified STM32WL LoRa radio module, external antenna on an SMA connector; low-µA sleep for battery operation<span class="star">*</span></td></tr>
   </table>
 </div>
 

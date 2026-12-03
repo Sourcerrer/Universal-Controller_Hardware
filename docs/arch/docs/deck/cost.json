@@ -26,9 +26,9 @@
   ],
   [
    "LoRa",
-   1169,
-   1954,
-   2540
+   1644,
+   2666,
+   3466
   ],
   [
    "Battery + charger board with 18650 cell — optional, per module",
@@ -85,6 +85,13 @@
    100,
    150,
    195
+  ],
+  [
+   "Seeed Wio-E5 instead of RAK3172-TE (option 2)",
+   "LoRa",
+   -184,
+   -276,
+   -359
   ]
  ],
  "systems": [
@@ -108,21 +115,21 @@
   ],
   [
    "4G + LoRa gateway: Fieldbus controller + 4G + GPS + LoRa",
-   5618,
-   10627,
-   13815
+   6093,
+   11340,
+   14741
   ],
   [
    "Full stack: all four modules",
-   7577,
-   13766,
-   17895
+   8052,
+   14478,
+   18821
   ],
   [
    "LoRa node, standalone",
-   1169,
-   1954,
-   2540
+   1644,
+   2666,
+   3466
   ],
   [
    "Wi-Fi + BLE node, standalone",

@@ -24,7 +24,7 @@ Every module carries its own power stage on its PCB (PWR-10; on the Fieldbus con
 
 ## Order of work
 
-PRD → specifications (`docs/02_Specifications.md`, not written yet) → architecture diagram → schematics, BOM, PCB, Gerbers in KiCad (KiCad MCP tools, driven by the same diagram). Don't skip ahead on your own, but follow the owner when they ask out of order.
+PRD → specifications (`docs/02_Specifications.md`, draft 0.1 since 2026-11-29) → architecture diagram → schematics, BOM, PCB, Gerbers in KiCad (KiCad MCP tools, driven by the same diagram). Don't skip ahead on your own, but follow the owner when they ask out of order.
 
 Since 2026-11-24 the design work is split by module (see `hardware/CLAUDE.md`):
 - **Shared interfaces stay here** in `docs/02_Specifications.md`: stack bus, 4G UART link, battery-board socket, power stage, enclosure family.

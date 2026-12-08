@@ -6,7 +6,7 @@
 <text x="40" y="80" font-size="12.5" font-weight="normal" text-anchor="start" fill="#4a5560">INR per unit at 100 units. Every module includes its own power stage (buck regulator + input protection, PWR-10); the battery + charger board is optional, one</text>
 <text x="40" y="96" font-size="12.5" font-weight="normal" text-anchor="start" fill="#4a5560">per module. The adapter is separate. BOMs are research-based estimates (R02–R22), no quotes yet — treat as ±25 %.</text>
 <text x="1640" y="58" font-size="16" font-weight="bold" text-anchor="end" fill="#1b1f24">Universal Controller</text>
-<text x="1640" y="82" font-size="12" font-weight="normal" text-anchor="end" fill="#4a5560">Draft C.34 · 2026-12-03 · PRD 0.7 · prices at 100 units</text>
+<text x="1640" y="82" font-size="12" font-weight="normal" text-anchor="end" fill="#4a5560">Draft C.36 · 2026-12-08 · PRD 0.7 · prices at 100 units</text>
 <text x="40" y="136" font-size="14" font-weight="bold" text-anchor="start" fill="#1b1f24">1 · Price build-up per item</text>
 <rect x="40" y="146" width="844" height="36" rx="0" fill="#23303d" stroke="#23303d" stroke-width="1.4"/>
 <text x="48" y="168.0" font-size="10.5" font-weight="bold" text-anchor="start" fill="#ffffff">Step</text>
@@ -35,7 +35,7 @@
 <text x="426" y="197.0" font-size="10.5" font-weight="normal" text-anchor="end" fill="#1b1f24">2,530</text>
 <text x="516" y="197.0" font-size="10.5" font-weight="normal" text-anchor="end" fill="#1b1f24">1,799</text>
 <text x="606" y="197.0" font-size="10.5" font-weight="normal" text-anchor="end" fill="#1b1f24">1,959</text>
-<text x="696" y="197.0" font-size="10.5" font-weight="normal" text-anchor="end" fill="#1b1f24">1,644</text>
+<text x="696" y="197.0" font-size="10.5" font-weight="normal" text-anchor="end" fill="#1b1f24">1,895</text>
 <text x="786" y="197.0" font-size="10.5" font-weight="normal" text-anchor="end" fill="#1b1f24">205</text>
 <text x="876" y="197.0" font-size="10.5" font-weight="normal" text-anchor="end" fill="#1b1f24">520</text>
 <rect x="40" y="204" width="844" height="22" rx="0" fill="#ffffff" stroke="#c9d0d8" stroke-width="0.8"/>
@@ -44,7 +44,7 @@
 <text x="426" y="219.0" font-size="10.5" font-weight="normal" text-anchor="end" fill="#1b1f24">1,265</text>
 <text x="516" y="219.0" font-size="10.5" font-weight="normal" text-anchor="end" fill="#1b1f24">900</text>
 <text x="606" y="219.0" font-size="10.5" font-weight="normal" text-anchor="end" fill="#1b1f24">980</text>
-<text x="696" y="219.0" font-size="10.5" font-weight="normal" text-anchor="end" fill="#1b1f24">822</text>
+<text x="696" y="219.0" font-size="10.5" font-weight="normal" text-anchor="end" fill="#1b1f24">948</text>
 <text x="786" y="219.0" font-size="10.5" font-weight="normal" text-anchor="end" fill="#1b1f24">102</text>
 <text x="876" y="219.0" font-size="10.5" font-weight="normal" text-anchor="end" fill="#1b1f24">260</text>
 <rect x="40" y="226" width="844" height="22" rx="0" fill="#f6f8fa" stroke="#c9d0d8" stroke-width="0.8"/>
@@ -53,7 +53,7 @@
 <text x="426" y="241.0" font-size="10.5" font-weight="normal" text-anchor="end" fill="#1b1f24">3,795</text>
 <text x="516" y="241.0" font-size="10.5" font-weight="normal" text-anchor="end" fill="#1b1f24">2,698</text>
 <text x="606" y="241.0" font-size="10.5" font-weight="normal" text-anchor="end" fill="#1b1f24">2,938</text>
-<text x="696" y="241.0" font-size="10.5" font-weight="normal" text-anchor="end" fill="#1b1f24">2,466</text>
+<text x="696" y="241.0" font-size="10.5" font-weight="normal" text-anchor="end" fill="#1b1f24">2,842</text>
 <text x="786" y="241.0" font-size="10.5" font-weight="normal" text-anchor="end" fill="#1b1f24">308</text>
 <text x="876" y="241.0" font-size="10.5" font-weight="normal" text-anchor="end" fill="#1b1f24">780</text>
 <rect x="40" y="248" width="844" height="22" rx="0" fill="#ffffff" stroke="#c9d0d8" stroke-width="0.8"/>
@@ -71,7 +71,7 @@
 <text x="426" y="285.0" font-size="10.5" font-weight="bold" text-anchor="end" fill="#1b1f24">5,045</text>
 <text x="516" y="285.0" font-size="10.5" font-weight="bold" text-anchor="end" fill="#1b1f24">3,448</text>
 <text x="606" y="285.0" font-size="10.5" font-weight="bold" text-anchor="end" fill="#1b1f24">3,138</text>
-<text x="696" y="285.0" font-size="10.5" font-weight="bold" text-anchor="end" fill="#1b1f24">2,666</text>
+<text x="696" y="285.0" font-size="10.5" font-weight="bold" text-anchor="end" fill="#1b1f24">3,042</text>
 <text x="786" y="285.0" font-size="10.5" font-weight="bold" text-anchor="end" fill="#1b1f24">308</text>
 <text x="876" y="285.0" font-size="10.5" font-weight="bold" text-anchor="end" fill="#1b1f24">780</text>
 <rect x="40" y="292" width="844" height="22" rx="0" fill="#ffffff" stroke="#c9d0d8" stroke-width="0.8"/>
@@ -80,7 +80,7 @@
 <text x="426" y="307.0" font-size="10.5" font-weight="normal" text-anchor="end" fill="#1b1f24">1,514</text>
 <text x="516" y="307.0" font-size="10.5" font-weight="normal" text-anchor="end" fill="#1b1f24">1,035</text>
 <text x="606" y="307.0" font-size="10.5" font-weight="normal" text-anchor="end" fill="#1b1f24">942</text>
-<text x="696" y="307.0" font-size="10.5" font-weight="normal" text-anchor="end" fill="#1b1f24">800</text>
+<text x="696" y="307.0" font-size="10.5" font-weight="normal" text-anchor="end" fill="#1b1f24">913</text>
 <text x="786" y="307.0" font-size="10.5" font-weight="normal" text-anchor="end" fill="#1b1f24">92</text>
 <text x="876" y="307.0" font-size="10.5" font-weight="normal" text-anchor="end" fill="#1b1f24">234</text>
 <rect x="40" y="314" width="844" height="22" rx="0" fill="#e8f0fb" stroke="#c9d0d8" stroke-width="0.8"/>
@@ -89,7 +89,7 @@
 <text x="426" y="329.0" font-size="10.5" font-weight="bold" text-anchor="end" fill="#1b1f24">6,558</text>
 <text x="516" y="329.0" font-size="10.5" font-weight="bold" text-anchor="end" fill="#1b1f24">4,483</text>
 <text x="606" y="329.0" font-size="10.5" font-weight="bold" text-anchor="end" fill="#1b1f24">4,080</text>
-<text x="696" y="329.0" font-size="10.5" font-weight="bold" text-anchor="end" fill="#1b1f24">3,466</text>
+<text x="696" y="329.0" font-size="10.5" font-weight="bold" text-anchor="end" fill="#1b1f24">3,955</text>
 <text x="786" y="329.0" font-size="10.5" font-weight="bold" text-anchor="end" fill="#1b1f24">400</text>
 <text x="876" y="329.0" font-size="10.5" font-weight="bold" text-anchor="end" fill="#1b1f24">1,014</text>
 <rect x="40" y="336" width="844" height="22" rx="0" fill="#ffffff" stroke="#c9d0d8" stroke-width="0.8"/>
@@ -107,7 +107,7 @@
 <text x="426" y="373.0" font-size="10.5" font-weight="bold" text-anchor="end" fill="#c46a00">8,184</text>
 <text x="516" y="373.0" font-size="10.5" font-weight="bold" text-anchor="end" fill="#c46a00">6,108</text>
 <text x="606" y="373.0" font-size="10.5" font-weight="bold" text-anchor="end" fill="#c46a00">6,420</text>
-<text x="696" y="373.0" font-size="10.5" font-weight="bold" text-anchor="end" fill="#c46a00">5,806</text>
+<text x="696" y="373.0" font-size="10.5" font-weight="bold" text-anchor="end" fill="#c46a00">6,295</text>
 <text x="786" y="373.0" font-size="10.5" font-weight="normal" text-anchor="end" fill="#8a96a3">—</text>
 <text x="876" y="373.0" font-size="10.5" font-weight="normal" text-anchor="end" fill="#8a96a3">—</text>
 <rect x="40" y="380" width="844" height="22" rx="0" fill="#ffffff" stroke="#c9d0d8" stroke-width="0.8"/>
@@ -149,9 +149,9 @@
 <text x="1386" y="307.0" font-size="10.5" font-weight="normal" text-anchor="start" fill="#4a5560">Wi-Fi + BLE</text>
 <text x="1632" y="307.0" font-size="10.5" font-weight="bold" text-anchor="end" fill="#1b1f24">+195</text>
 <rect x="924" y="314" width="716" height="22" rx="0" fill="#f6f8fa" stroke="#c9d0d8" stroke-width="0.8"/>
-<text x="932" y="329.0" font-size="10.5" font-weight="normal" text-anchor="start" fill="#1b1f24">Seeed Wio-E5 instead of RAK3172-TE (option 2)</text>
+<text x="932" y="329.0" font-size="10.5" font-weight="normal" text-anchor="start" fill="#1b1f24">Seeed Wio-E5 instead of RAK3172-T (option 2)</text>
 <text x="1386" y="329.0" font-size="10.5" font-weight="normal" text-anchor="start" fill="#4a5560">LoRa</text>
-<text x="1632" y="329.0" font-size="10.5" font-weight="bold" text-anchor="end" fill="#1b1f24">−359</text>
+<text x="1632" y="329.0" font-size="10.5" font-weight="bold" text-anchor="end" fill="#1b1f24">+343</text>
 <rect x="924" y="336" width="716" height="22" rx="0" fill="#ffffff" stroke="#c9d0d8" stroke-width="0.8"/>
 <text x="932" y="351.0" font-size="10.5" font-weight="normal" text-anchor="start" fill="#1b1f24">Battery + charger board with 18650 cell</text>
 <text x="1386" y="351.0" font-size="10.5" font-weight="normal" text-anchor="start" fill="#4a5560">Per module</text>
@@ -191,10 +191,10 @@
 <rect x="180" y="514" width="124" height="22" rx="5" fill="none" stroke="#d5dbe2" stroke-width="1" stroke-dasharray="7 4"/>
 <rect x="312" y="514" width="124" height="22" rx="5" fill="none" stroke="#d5dbe2" stroke-width="1" stroke-dasharray="7 4"/>
 <rect x="444" y="514" width="124" height="22" rx="5" fill="none" stroke="#d5dbe2" stroke-width="1" stroke-dasharray="7 4"/>
-<rect x="590" y="519" width="47.0262573453622" height="12" rx="0" fill="#33414f" stroke="#33414f" stroke-width="0"/>
-<rect x="637.0262573453622" y="519" width="23.5131286726811" height="12" rx="0" fill="#8fa1b3" stroke="#8fa1b3" stroke-width="0"/>
-<rect x="660.5393860180433" y="519" width="22.182196861019907" height="12" rx="0" fill="#c46a00" stroke="#c46a00" stroke-width="0"/>
-<rect x="682.7215828790631" y="519" width="27.816474863718962" height="12" rx="0" fill="#e9b872" stroke="#e9b872" stroke-width="0"/>
+<rect x="590" y="519" width="45.83433665530001" height="12" rx="0" fill="#33414f" stroke="#33414f" stroke-width="0"/>
+<rect x="635.8343366553" y="519" width="22.917168327650003" height="12" rx="0" fill="#8fa1b3" stroke="#8fa1b3" stroke-width="0"/>
+<rect x="658.75150498295" y="519" width="21.61997012042453" height="12" rx="0" fill="#c46a00" stroke="#c46a00" stroke-width="0"/>
+<rect x="680.3714751033746" y="519" width="27.11144253101236" height="12" rx="0" fill="#e9b872" stroke="#e9b872" stroke-width="0"/>
 <text x="1018" y="529.0" font-size="10.5" font-weight="normal" text-anchor="end" fill="#1b1f24">2,650</text>
 <text x="1130" y="529.0" font-size="10.5" font-weight="normal" text-anchor="end" fill="#1b1f24">1,325</text>
 <text x="1222" y="529.0" font-size="10.5" font-weight="normal" text-anchor="end" fill="#1b1f24">3,975</text>
@@ -213,10 +213,10 @@
 <text x="187" y="563" font-size="9" font-weight="normal" text-anchor="start" fill="#4a5560">4,483 after profit</text>
 <rect x="312" y="544" width="124" height="22" rx="5" fill="none" stroke="#d5dbe2" stroke-width="1" stroke-dasharray="7 4"/>
 <rect x="444" y="544" width="124" height="22" rx="5" fill="none" stroke="#d5dbe2" stroke-width="1" stroke-dasharray="7 4"/>
-<rect x="590" y="549" width="31.924617722379846" height="12" rx="0" fill="#33414f" stroke="#33414f" stroke-width="0"/>
-<rect x="621.9246177223798" y="549" width="15.962308861189923" height="12" rx="0" fill="#8fa1b3" stroke="#8fa1b3" stroke-width="0"/>
-<rect x="637.8869265835698" y="549" width="13.309318116611943" height="12" rx="0" fill="#c46a00" stroke="#c46a00" stroke-width="0"/>
-<rect x="651.1962447001818" y="549" width="18.358873410054514" height="12" rx="0" fill="#e9b872" stroke="#e9b872" stroke-width="0"/>
+<rect x="590" y="549" width="31.115460997314983" height="12" rx="0" fill="#33414f" stroke="#33414f" stroke-width="0"/>
+<rect x="621.115460997315" y="549" width="15.557730498657492" height="12" rx="0" fill="#8fa1b3" stroke="#8fa1b3" stroke-width="0"/>
+<rect x="636.6731914959726" y="549" width="12.971982072254718" height="12" rx="0" fill="#c46a00" stroke="#c46a00" stroke-width="0"/>
+<rect x="649.6451735682273" y="549" width="17.893552070468157" height="12" rx="0" fill="#e9b872" stroke="#e9b872" stroke-width="0"/>
 <text x="1018" y="559.0" font-size="10.5" font-weight="normal" text-anchor="end" fill="#1b1f24">1,799</text>
 <text x="1130" y="559.0" font-size="10.5" font-weight="normal" text-anchor="end" fill="#1b1f24">900</text>
 <text x="1222" y="559.0" font-size="10.5" font-weight="normal" text-anchor="end" fill="#1b1f24">2,698</text>
@@ -235,10 +235,10 @@
 <text x="319" y="583" font-size="9.5" font-weight="bold" text-anchor="start" fill="#1f7f8c">Wi-Fi + BLE</text>
 <text x="319" y="593" font-size="9" font-weight="normal" text-anchor="start" fill="#4a5560">4,080 after profit</text>
 <rect x="444" y="574" width="124" height="22" rx="5" fill="none" stroke="#d5dbe2" stroke-width="1" stroke-dasharray="7 4"/>
-<rect x="590" y="579" width="34.7639389205904" height="12" rx="0" fill="#33414f" stroke="#33414f" stroke-width="0"/>
-<rect x="624.7639389205904" y="579" width="17.3819694602952" height="12" rx="0" fill="#8fa1b3" stroke="#8fa1b3" stroke-width="0"/>
-<rect x="642.1459083808855" y="579" width="3.549151497763185" height="12" rx="0" fill="#c46a00" stroke="#c46a00" stroke-width="0"/>
-<rect x="645.6950598786487" y="579" width="16.708517963594634" height="12" rx="0" fill="#e9b872" stroke="#e9b872" stroke-width="0"/>
+<rect x="590" y="579" width="33.882817172729325" height="12" rx="0" fill="#33414f" stroke="#33414f" stroke-width="0"/>
+<rect x="623.8828171727293" y="579" width="16.941408586364663" height="12" rx="0" fill="#8fa1b3" stroke="#8fa1b3" stroke-width="0"/>
+<rect x="640.824225759094" y="579" width="3.459195219267925" height="12" rx="0" fill="#c46a00" stroke="#c46a00" stroke-width="0"/>
+<rect x="644.283420978362" y="579" width="16.285026293508572" height="12" rx="0" fill="#e9b872" stroke="#e9b872" stroke-width="0"/>
 <text x="1018" y="589.0" font-size="10.5" font-weight="normal" text-anchor="end" fill="#1b1f24">1,959</text>
 <text x="1130" y="589.0" font-size="10.5" font-weight="normal" text-anchor="end" fill="#1b1f24">980</text>
 <text x="1222" y="589.0" font-size="10.5" font-weight="normal" text-anchor="end" fill="#1b1f24">2,938</text>
@@ -256,18 +256,18 @@
 <rect x="312" y="604" width="124" height="22" rx="5" fill="none" stroke="#d5dbe2" stroke-width="1" stroke-dasharray="7 4"/>
 <rect x="444" y="604" width="124" height="22" rx="5" fill="#dcf3e0" stroke="#2e8540" stroke-width="1.3"/>
 <text x="451" y="613" font-size="9.5" font-weight="bold" text-anchor="start" fill="#2e8540">LoRa</text>
-<text x="451" y="623" font-size="9" font-weight="normal" text-anchor="start" fill="#4a5560">3,466 after profit</text>
-<rect x="590" y="609" width="29.17402531161338" height="12" rx="0" fill="#33414f" stroke="#33414f" stroke-width="0"/>
-<rect x="619.1740253116134" y="609" width="14.58701265580669" height="12" rx="0" fill="#8fa1b3" stroke="#8fa1b3" stroke-width="0"/>
-<rect x="633.7610379674201" y="609" width="3.549151497763185" height="12" rx="0" fill="#c46a00" stroke="#c46a00" stroke-width="0"/>
-<rect x="637.3101894651833" y="609" width="14.193056839554977" height="12" rx="0" fill="#e9b872" stroke="#e9b872" stroke-width="0"/>
-<text x="1018" y="619.0" font-size="10.5" font-weight="normal" text-anchor="end" fill="#1b1f24">1,644</text>
-<text x="1130" y="619.0" font-size="10.5" font-weight="normal" text-anchor="end" fill="#1b1f24">822</text>
-<text x="1222" y="619.0" font-size="10.5" font-weight="normal" text-anchor="end" fill="#1b1f24">2,466</text>
+<text x="451" y="623" font-size="9" font-weight="normal" text-anchor="start" fill="#4a5560">3,955 after profit</text>
+<rect x="590" y="609" width="32.775874702563584" height="12" rx="0" fill="#33414f" stroke="#33414f" stroke-width="0"/>
+<rect x="622.7758747025636" y="609" width="16.387937351281792" height="12" rx="0" fill="#8fa1b3" stroke="#8fa1b3" stroke-width="0"/>
+<rect x="639.1638120538454" y="609" width="3.459195219267925" height="12" rx="0" fill="#c46a00" stroke="#c46a00" stroke-width="0"/>
+<rect x="642.6230072731133" y="609" width="15.786902181933991" height="12" rx="0" fill="#e9b872" stroke="#e9b872" stroke-width="0"/>
+<text x="1018" y="619.0" font-size="10.5" font-weight="normal" text-anchor="end" fill="#1b1f24">1,895</text>
+<text x="1130" y="619.0" font-size="10.5" font-weight="normal" text-anchor="end" fill="#1b1f24">948</text>
+<text x="1222" y="619.0" font-size="10.5" font-weight="normal" text-anchor="end" fill="#1b1f24">2,842</text>
 <text x="1312" y="619.0" font-size="10.5" font-weight="normal" text-anchor="end" fill="#1b1f24">200</text>
-<text x="1424" y="619.0" font-size="10.5" font-weight="bold" text-anchor="end" fill="#1b1f24">2,666</text>
-<text x="1512" y="619.0" font-size="10.5" font-weight="normal" text-anchor="end" fill="#1b1f24">800</text>
-<text x="1632" y="619.0" font-size="12" font-weight="bold" text-anchor="end" fill="#1b1f24">3,466</text>
+<text x="1424" y="619.0" font-size="10.5" font-weight="bold" text-anchor="end" fill="#1b1f24">3,042</text>
+<text x="1512" y="619.0" font-size="10.5" font-weight="normal" text-anchor="end" fill="#1b1f24">913</text>
+<text x="1632" y="619.0" font-size="12" font-weight="bold" text-anchor="end" fill="#1b1f24">3,955</text>
 <line x1="580" y1="600" x2="580" y2="630" stroke="#5a6470" stroke-width="1.2"/>
 <line x1="934" y1="600" x2="934" y2="630" stroke="#5a6470" stroke-width="1.2"/>
 <rect x="40" y="630" width="1600" height="24" rx="0" fill="#e1e7ee" stroke="#c9d0d8" stroke-width="0.8"/>
@@ -283,10 +283,10 @@
 <text x="187" y="677" font-size="9" font-weight="normal" text-anchor="start" fill="#4a5560">4,483 after profit</text>
 <rect x="312" y="658" width="124" height="22" rx="5" fill="none" stroke="#d5dbe2" stroke-width="1" stroke-dasharray="7 4"/>
 <rect x="444" y="658" width="124" height="22" rx="5" fill="none" stroke="#d5dbe2" stroke-width="1" stroke-dasharray="7 4"/>
-<rect x="590" y="663" width="78.95087506774205" height="12" rx="0" fill="#33414f" stroke="#33414f" stroke-width="0"/>
-<rect x="668.950875067742" y="663" width="39.47543753387102" height="12" rx="0" fill="#8fa1b3" stroke="#8fa1b3" stroke-width="0"/>
-<rect x="708.4263126016131" y="663" width="35.49151497763185" height="12" rx="0" fill="#c46a00" stroke="#c46a00" stroke-width="0"/>
-<rect x="743.9178275792449" y="663" width="46.17534827377348" height="12" rx="0" fill="#e9b872" stroke="#e9b872" stroke-width="0"/>
+<rect x="590" y="663" width="76.94979765261499" height="12" rx="0" fill="#33414f" stroke="#33414f" stroke-width="0"/>
+<rect x="666.949797652615" y="663" width="38.474898826307495" height="12" rx="0" fill="#8fa1b3" stroke="#8fa1b3" stroke-width="0"/>
+<rect x="705.4246964789224" y="663" width="34.591952192679244" height="12" rx="0" fill="#c46a00" stroke="#c46a00" stroke-width="0"/>
+<rect x="740.0166486716017" y="663" width="45.00499460148052" height="12" rx="0" fill="#e9b872" stroke="#e9b872" stroke-width="0"/>
 <text x="1018" y="673.0" font-size="10.5" font-weight="normal" text-anchor="end" fill="#1b1f24">4,449</text>
 <text x="1130" y="673.0" font-size="10.5" font-weight="normal" text-anchor="end" fill="#1b1f24">2,224</text>
 <text x="1222" y="673.0" font-size="10.5" font-weight="normal" text-anchor="end" fill="#1b1f24">6,674</text>
@@ -307,10 +307,10 @@
 <text x="319" y="697" font-size="9.5" font-weight="bold" text-anchor="start" fill="#1f7f8c">Wi-Fi + BLE</text>
 <text x="319" y="707" font-size="9" font-weight="normal" text-anchor="start" fill="#4a5560">4,080 after profit</text>
 <rect x="444" y="688" width="124" height="22" rx="5" fill="none" stroke="#d5dbe2" stroke-width="1" stroke-dasharray="7 4"/>
-<rect x="590" y="693" width="81.7901962659526" height="12" rx="0" fill="#33414f" stroke="#33414f" stroke-width="0"/>
-<rect x="671.7901962659525" y="693" width="40.8950981329763" height="12" rx="0" fill="#8fa1b3" stroke="#8fa1b3" stroke-width="0"/>
-<rect x="712.6852943989288" y="693" width="25.73134835878309" height="12" rx="0" fill="#c46a00" stroke="#c46a00" stroke-width="0"/>
-<rect x="738.4166427577119" y="693" width="44.524992827313596" height="12" rx="0" fill="#e9b872" stroke="#e9b872" stroke-width="0"/>
+<rect x="590" y="693" width="79.71715382802932" height="12" rx="0" fill="#33414f" stroke="#33414f" stroke-width="0"/>
+<rect x="669.7171538280293" y="693" width="39.85857691401466" height="12" rx="0" fill="#8fa1b3" stroke="#8fa1b3" stroke-width="0"/>
+<rect x="709.5757307420439" y="693" width="25.079165339692455" height="12" rx="0" fill="#c46a00" stroke="#c46a00" stroke-width="0"/>
+<rect x="734.6548960817364" y="693" width="43.39646882452094" height="12" rx="0" fill="#e9b872" stroke="#e9b872" stroke-width="0"/>
 <text x="1018" y="703.0" font-size="10.5" font-weight="normal" text-anchor="end" fill="#1b1f24">4,609</text>
 <text x="1130" y="703.0" font-size="10.5" font-weight="normal" text-anchor="end" fill="#1b1f24">2,304</text>
 <text x="1222" y="703.0" font-size="10.5" font-weight="normal" text-anchor="end" fill="#1b1f24">6,914</text>
@@ -330,18 +330,18 @@
 <rect x="312" y="718" width="124" height="22" rx="5" fill="none" stroke="#d5dbe2" stroke-width="1" stroke-dasharray="7 4"/>
 <rect x="444" y="718" width="124" height="22" rx="5" fill="#dcf3e0" stroke="#2e8540" stroke-width="1.3"/>
 <text x="451" y="727" font-size="9.5" font-weight="bold" text-anchor="start" fill="#2e8540">LoRa</text>
-<text x="451" y="737" font-size="9" font-weight="normal" text-anchor="start" fill="#4a5560">3,466 after profit</text>
-<rect x="590" y="723" width="76.20028265697557" height="12" rx="0" fill="#33414f" stroke="#33414f" stroke-width="0"/>
-<rect x="666.2002826569756" y="723" width="38.10014132848779" height="12" rx="0" fill="#8fa1b3" stroke="#8fa1b3" stroke-width="0"/>
-<rect x="704.3004239854633" y="723" width="25.73134835878309" height="12" rx="0" fill="#c46a00" stroke="#c46a00" stroke-width="0"/>
-<rect x="730.0317723442464" y="723" width="42.00953170327394" height="12" rx="0" fill="#e9b872" stroke="#e9b872" stroke-width="0"/>
-<text x="1018" y="733.0" font-size="10.5" font-weight="normal" text-anchor="end" fill="#1b1f24">4,294</text>
-<text x="1130" y="733.0" font-size="10.5" font-weight="normal" text-anchor="end" fill="#1b1f24">2,147</text>
-<text x="1222" y="733.0" font-size="10.5" font-weight="normal" text-anchor="end" fill="#1b1f24">6,441</text>
+<text x="451" y="737" font-size="9" font-weight="normal" text-anchor="start" fill="#4a5560">3,955 after profit</text>
+<rect x="590" y="723" width="78.61021135786359" height="12" rx="0" fill="#33414f" stroke="#33414f" stroke-width="0"/>
+<rect x="668.6102113578636" y="723" width="39.305105678931795" height="12" rx="0" fill="#8fa1b3" stroke="#8fa1b3" stroke-width="0"/>
+<rect x="707.9153170367954" y="723" width="25.079165339692455" height="12" rx="0" fill="#c46a00" stroke="#c46a00" stroke-width="0"/>
+<rect x="732.9944823764879" y="723" width="42.898344712946354" height="12" rx="0" fill="#e9b872" stroke="#e9b872" stroke-width="0"/>
+<text x="1018" y="733.0" font-size="10.5" font-weight="normal" text-anchor="end" fill="#1b1f24">4,545</text>
+<text x="1130" y="733.0" font-size="10.5" font-weight="normal" text-anchor="end" fill="#1b1f24">2,272</text>
+<text x="1222" y="733.0" font-size="10.5" font-weight="normal" text-anchor="end" fill="#1b1f24">6,818</text>
 <text x="1312" y="733.0" font-size="10.5" font-weight="normal" text-anchor="end" fill="#1b1f24">1,450</text>
-<text x="1424" y="733.0" font-size="10.5" font-weight="bold" text-anchor="end" fill="#1b1f24">7,891</text>
-<text x="1512" y="733.0" font-size="10.5" font-weight="normal" text-anchor="end" fill="#1b1f24">2,367</text>
-<text x="1632" y="733.0" font-size="12" font-weight="bold" text-anchor="end" fill="#1b1f24">10,258</text>
+<text x="1424" y="733.0" font-size="10.5" font-weight="bold" text-anchor="end" fill="#1b1f24">8,268</text>
+<text x="1512" y="733.0" font-size="10.5" font-weight="normal" text-anchor="end" fill="#1b1f24">2,480</text>
+<text x="1632" y="733.0" font-size="12" font-weight="bold" text-anchor="end" fill="#1b1f24">10,748</text>
 <line x1="580" y1="714" x2="580" y2="744" stroke="#5a6470" stroke-width="1.2"/>
 <line x1="934" y1="714" x2="934" y2="744" stroke="#5a6470" stroke-width="1.2"/>
 <rect x="40" y="744" width="1600" height="30" rx="0" fill="#f6f8fa" stroke="#c9d0d8" stroke-width="0.8"/>
@@ -355,10 +355,10 @@
 <text x="319" y="757" font-size="9.5" font-weight="bold" text-anchor="start" fill="#1f7f8c">Wi-Fi + BLE</text>
 <text x="319" y="767" font-size="9" font-weight="normal" text-anchor="start" fill="#4a5560">4,080 after profit</text>
 <rect x="444" y="748" width="124" height="22" rx="5" fill="none" stroke="#d5dbe2" stroke-width="1" stroke-dasharray="7 4"/>
-<rect x="590" y="753" width="66.68855664297024" height="12" rx="0" fill="#33414f" stroke="#33414f" stroke-width="0"/>
-<rect x="656.6885566429703" y="753" width="33.34427832148512" height="12" rx="0" fill="#8fa1b3" stroke="#8fa1b3" stroke-width="0"/>
-<rect x="690.0328349644554" y="753" width="16.858469614375128" height="12" rx="0" fill="#c46a00" stroke="#c46a00" stroke-width="0"/>
-<rect x="706.8913045788306" y="753" width="35.06739137364915" height="12" rx="0" fill="#e9b872" stroke="#e9b872" stroke-width="0"/>
+<rect x="590" y="753" width="64.9982781700443" height="12" rx="0" fill="#33414f" stroke="#33414f" stroke-width="0"/>
+<rect x="654.9982781700443" y="753" width="32.49913908502215" height="12" rx="0" fill="#8fa1b3" stroke="#8fa1b3" stroke-width="0"/>
+<rect x="687.4974172550665" y="753" width="16.431177291522644" height="12" rx="0" fill="#c46a00" stroke="#c46a00" stroke-width="0"/>
+<rect x="703.9285945465891" y="753" width="34.17857836397673" height="12" rx="0" fill="#e9b872" stroke="#e9b872" stroke-width="0"/>
 <text x="1018" y="763.0" font-size="10.5" font-weight="normal" text-anchor="end" fill="#1b1f24">3,758</text>
 <text x="1130" y="763.0" font-size="10.5" font-weight="normal" text-anchor="end" fill="#1b1f24">1,879</text>
 <text x="1222" y="763.0" font-size="10.5" font-weight="normal" text-anchor="end" fill="#1b1f24">5,637</text>
@@ -378,18 +378,18 @@
 <rect x="312" y="778" width="124" height="22" rx="5" fill="none" stroke="#d5dbe2" stroke-width="1" stroke-dasharray="7 4"/>
 <rect x="444" y="778" width="124" height="22" rx="5" fill="#dcf3e0" stroke="#2e8540" stroke-width="1.3"/>
 <text x="451" y="787" font-size="9.5" font-weight="bold" text-anchor="start" fill="#2e8540">LoRa</text>
-<text x="451" y="797" font-size="9" font-weight="normal" text-anchor="start" fill="#4a5560">3,466 after profit</text>
-<rect x="590" y="783" width="61.09864303399323" height="12" rx="0" fill="#33414f" stroke="#33414f" stroke-width="0"/>
-<rect x="651.0986430339932" y="783" width="30.549321516996613" height="12" rx="0" fill="#8fa1b3" stroke="#8fa1b3" stroke-width="0"/>
-<rect x="681.6479645509899" y="783" width="16.858469614375128" height="12" rx="0" fill="#c46a00" stroke="#c46a00" stroke-width="0"/>
-<rect x="698.506434165365" y="783" width="32.55193024960949" height="12" rx="0" fill="#e9b872" stroke="#e9b872" stroke-width="0"/>
-<text x="1018" y="793.0" font-size="10.5" font-weight="normal" text-anchor="end" fill="#1b1f24">3,443</text>
-<text x="1130" y="793.0" font-size="10.5" font-weight="normal" text-anchor="end" fill="#1b1f24">1,722</text>
-<text x="1222" y="793.0" font-size="10.5" font-weight="normal" text-anchor="end" fill="#1b1f24">5,164</text>
+<text x="451" y="797" font-size="9" font-weight="normal" text-anchor="start" fill="#4a5560">3,955 after profit</text>
+<rect x="590" y="783" width="63.89133569987857" height="12" rx="0" fill="#33414f" stroke="#33414f" stroke-width="0"/>
+<rect x="653.8913356998786" y="783" width="31.945667849939284" height="12" rx="0" fill="#8fa1b3" stroke="#8fa1b3" stroke-width="0"/>
+<rect x="685.8370035498178" y="783" width="16.431177291522644" height="12" rx="0" fill="#c46a00" stroke="#c46a00" stroke-width="0"/>
+<rect x="702.2681808413405" y="783" width="33.68045425240215" height="12" rx="0" fill="#e9b872" stroke="#e9b872" stroke-width="0"/>
+<text x="1018" y="793.0" font-size="10.5" font-weight="normal" text-anchor="end" fill="#1b1f24">3,694</text>
+<text x="1130" y="793.0" font-size="10.5" font-weight="normal" text-anchor="end" fill="#1b1f24">1,847</text>
+<text x="1222" y="793.0" font-size="10.5" font-weight="normal" text-anchor="end" fill="#1b1f24">5,541</text>
 <text x="1312" y="793.0" font-size="10.5" font-weight="normal" text-anchor="end" fill="#1b1f24">950</text>
-<text x="1424" y="793.0" font-size="10.5" font-weight="bold" text-anchor="end" fill="#1b1f24">6,114</text>
-<text x="1512" y="793.0" font-size="10.5" font-weight="normal" text-anchor="end" fill="#1b1f24">1,834</text>
-<text x="1632" y="793.0" font-size="12" font-weight="bold" text-anchor="end" fill="#1b1f24">7,949</text>
+<text x="1424" y="793.0" font-size="10.5" font-weight="bold" text-anchor="end" fill="#1b1f24">6,491</text>
+<text x="1512" y="793.0" font-size="10.5" font-weight="normal" text-anchor="end" fill="#1b1f24">1,947</text>
+<text x="1632" y="793.0" font-size="12" font-weight="bold" text-anchor="end" fill="#1b1f24">8,438</text>
 <line x1="580" y1="774" x2="580" y2="804" stroke="#5a6470" stroke-width="1.2"/>
 <line x1="934" y1="774" x2="934" y2="804" stroke="#5a6470" stroke-width="1.2"/>
 <rect x="40" y="804" width="1600" height="30" rx="0" fill="#f6f8fa" stroke="#c9d0d8" stroke-width="0.8"/>
@@ -402,18 +402,18 @@
 <text x="319" y="827" font-size="9" font-weight="normal" text-anchor="start" fill="#4a5560">4,080 after profit</text>
 <rect x="444" y="808" width="124" height="22" rx="5" fill="#dcf3e0" stroke="#2e8540" stroke-width="1.3"/>
 <text x="451" y="817" font-size="9.5" font-weight="bold" text-anchor="start" fill="#2e8540">LoRa</text>
-<text x="451" y="827" font-size="9" font-weight="normal" text-anchor="start" fill="#4a5560">3,466 after profit</text>
-<rect x="590" y="813" width="63.937964232203775" height="12" rx="0" fill="#33414f" stroke="#33414f" stroke-width="0"/>
-<rect x="653.9379642322037" y="813" width="31.968982116101888" height="12" rx="0" fill="#8fa1b3" stroke="#8fa1b3" stroke-width="0"/>
-<rect x="685.9069463483056" y="813" width="7.09830299552637" height="12" rx="0" fill="#c46a00" stroke="#c46a00" stroke-width="0"/>
-<rect x="693.005249343832" y="813" width="30.90157480314961" height="12" rx="0" fill="#e9b872" stroke="#e9b872" stroke-width="0"/>
-<text x="1018" y="823.0" font-size="10.5" font-weight="normal" text-anchor="end" fill="#1b1f24">3,603</text>
-<text x="1130" y="823.0" font-size="10.5" font-weight="normal" text-anchor="end" fill="#1b1f24">1,802</text>
-<text x="1222" y="823.0" font-size="10.5" font-weight="normal" text-anchor="end" fill="#1b1f24">5,404</text>
+<text x="451" y="827" font-size="9" font-weight="normal" text-anchor="start" fill="#4a5560">3,955 after profit</text>
+<rect x="590" y="813" width="66.65869187529292" height="12" rx="0" fill="#33414f" stroke="#33414f" stroke-width="0"/>
+<rect x="656.6586918752929" y="813" width="33.32934593764646" height="12" rx="0" fill="#8fa1b3" stroke="#8fa1b3" stroke-width="0"/>
+<rect x="689.9880378129394" y="813" width="6.91839043853585" height="12" rx="0" fill="#c46a00" stroke="#c46a00" stroke-width="0"/>
+<rect x="696.9064282514753" y="813" width="32.07192847544256" height="12" rx="0" fill="#e9b872" stroke="#e9b872" stroke-width="0"/>
+<text x="1018" y="823.0" font-size="10.5" font-weight="normal" text-anchor="end" fill="#1b1f24">3,854</text>
+<text x="1130" y="823.0" font-size="10.5" font-weight="normal" text-anchor="end" fill="#1b1f24">1,927</text>
+<text x="1222" y="823.0" font-size="10.5" font-weight="normal" text-anchor="end" fill="#1b1f24">5,781</text>
 <text x="1312" y="823.0" font-size="10.5" font-weight="normal" text-anchor="end" fill="#1b1f24">400</text>
-<text x="1424" y="823.0" font-size="10.5" font-weight="bold" text-anchor="end" fill="#1b1f24">5,804</text>
-<text x="1512" y="823.0" font-size="10.5" font-weight="normal" text-anchor="end" fill="#1b1f24">1,741</text>
-<text x="1632" y="823.0" font-size="12" font-weight="bold" text-anchor="end" fill="#1b1f24">7,546</text>
+<text x="1424" y="823.0" font-size="10.5" font-weight="bold" text-anchor="end" fill="#1b1f24">6,181</text>
+<text x="1512" y="823.0" font-size="10.5" font-weight="normal" text-anchor="end" fill="#1b1f24">1,854</text>
+<text x="1632" y="823.0" font-size="12" font-weight="bold" text-anchor="end" fill="#1b1f24">8,035</text>
 <line x1="580" y1="804" x2="580" y2="834" stroke="#5a6470" stroke-width="1.2"/>
 <line x1="934" y1="804" x2="934" y2="834" stroke="#5a6470" stroke-width="1.2"/>
 <rect x="40" y="834" width="1600" height="24" rx="0" fill="#e1e7ee" stroke="#c9d0d8" stroke-width="0.8"/>
@@ -431,10 +431,10 @@
 <text x="319" y="871" font-size="9.5" font-weight="bold" text-anchor="start" fill="#1f7f8c">Wi-Fi + BLE</text>
 <text x="319" y="881" font-size="9" font-weight="normal" text-anchor="start" fill="#4a5560">4,080 after profit</text>
 <rect x="444" y="862" width="124" height="22" rx="5" fill="none" stroke="#d5dbe2" stroke-width="1" stroke-dasharray="7 4"/>
-<rect x="590" y="867" width="113.71481398833244" height="12" rx="0" fill="#33414f" stroke="#33414f" stroke-width="0"/>
-<rect x="703.7148139883325" y="867" width="56.85740699416622" height="12" rx="0" fill="#8fa1b3" stroke="#8fa1b3" stroke-width="0"/>
-<rect x="760.5722209824987" y="867" width="39.040666475395035" height="12" rx="0" fill="#c46a00" stroke="#c46a00" stroke-width="0"/>
-<rect x="799.6128874578937" y="867" width="62.88386623736812" height="12" rx="0" fill="#e9b872" stroke="#e9b872" stroke-width="0"/>
+<rect x="590" y="867" width="110.83261482534431" height="12" rx="0" fill="#33414f" stroke="#33414f" stroke-width="0"/>
+<rect x="700.8326148253443" y="867" width="55.416307412672154" height="12" rx="0" fill="#8fa1b3" stroke="#8fa1b3" stroke-width="0"/>
+<rect x="756.2489222380165" y="867" width="38.05114741194717" height="12" rx="0" fill="#c46a00" stroke="#c46a00" stroke-width="0"/>
+<rect x="794.3000696499637" y="867" width="61.2900208949891" height="12" rx="0" fill="#e9b872" stroke="#e9b872" stroke-width="0"/>
 <text x="1018" y="877.0" font-size="10.5" font-weight="normal" text-anchor="end" fill="#1b1f24">6,408</text>
 <text x="1130" y="877.0" font-size="10.5" font-weight="normal" text-anchor="end" fill="#1b1f24">3,204</text>
 <text x="1222" y="877.0" font-size="10.5" font-weight="normal" text-anchor="end" fill="#1b1f24">9,612</text>
@@ -456,18 +456,18 @@
 <rect x="312" y="892" width="124" height="22" rx="5" fill="none" stroke="#d5dbe2" stroke-width="1" stroke-dasharray="7 4"/>
 <rect x="444" y="892" width="124" height="22" rx="5" fill="#dcf3e0" stroke="#2e8540" stroke-width="1.3"/>
 <text x="451" y="901" font-size="9.5" font-weight="bold" text-anchor="start" fill="#2e8540">LoRa</text>
-<text x="451" y="911" font-size="9" font-weight="normal" text-anchor="start" fill="#4a5560">3,466 after profit</text>
-<rect x="590" y="897" width="108.12490037935542" height="12" rx="0" fill="#33414f" stroke="#33414f" stroke-width="0"/>
-<rect x="698.1249003793554" y="897" width="54.06245018967771" height="12" rx="0" fill="#8fa1b3" stroke="#8fa1b3" stroke-width="0"/>
-<rect x="752.1873505690331" y="897" width="39.040666475395035" height="12" rx="0" fill="#c46a00" stroke="#c46a00" stroke-width="0"/>
-<rect x="791.2280170444282" y="897" width="60.36840511332846" height="12" rx="0" fill="#e9b872" stroke="#e9b872" stroke-width="0"/>
-<text x="1018" y="907.0" font-size="10.5" font-weight="normal" text-anchor="end" fill="#1b1f24">6,093</text>
-<text x="1130" y="907.0" font-size="10.5" font-weight="normal" text-anchor="end" fill="#1b1f24">3,046</text>
-<text x="1222" y="907.0" font-size="10.5" font-weight="normal" text-anchor="end" fill="#1b1f24">9,140</text>
+<text x="451" y="911" font-size="9" font-weight="normal" text-anchor="start" fill="#4a5560">3,955 after profit</text>
+<rect x="590" y="897" width="109.72567235517857" height="12" rx="0" fill="#33414f" stroke="#33414f" stroke-width="0"/>
+<rect x="699.7256723551786" y="897" width="54.86283617758929" height="12" rx="0" fill="#8fa1b3" stroke="#8fa1b3" stroke-width="0"/>
+<rect x="754.588508532768" y="897" width="38.05114741194717" height="12" rx="0" fill="#c46a00" stroke="#c46a00" stroke-width="0"/>
+<rect x="792.6396559447151" y="897" width="60.79189678341451" height="12" rx="0" fill="#e9b872" stroke="#e9b872" stroke-width="0"/>
+<text x="1018" y="907.0" font-size="10.5" font-weight="normal" text-anchor="end" fill="#1b1f24">6,344</text>
+<text x="1130" y="907.0" font-size="10.5" font-weight="normal" text-anchor="end" fill="#1b1f24">3,172</text>
+<text x="1222" y="907.0" font-size="10.5" font-weight="normal" text-anchor="end" fill="#1b1f24">9,516</text>
 <text x="1312" y="907.0" font-size="10.5" font-weight="normal" text-anchor="end" fill="#1b1f24">2,200</text>
-<text x="1424" y="907.0" font-size="10.5" font-weight="bold" text-anchor="end" fill="#1b1f24">11,340</text>
-<text x="1512" y="907.0" font-size="10.5" font-weight="normal" text-anchor="end" fill="#1b1f24">3,402</text>
-<text x="1632" y="907.0" font-size="12" font-weight="bold" text-anchor="end" fill="#1b1f24">14,741</text>
+<text x="1424" y="907.0" font-size="10.5" font-weight="bold" text-anchor="end" fill="#1b1f24">11,716</text>
+<text x="1512" y="907.0" font-size="10.5" font-weight="normal" text-anchor="end" fill="#1b1f24">3,515</text>
+<text x="1632" y="907.0" font-size="12" font-weight="bold" text-anchor="end" fill="#1b1f24">15,231</text>
 <line x1="580" y1="888" x2="580" y2="918" stroke="#5a6470" stroke-width="1.2"/>
 <line x1="934" y1="888" x2="934" y2="918" stroke="#5a6470" stroke-width="1.2"/>
 <rect x="40" y="918" width="1600" height="30" rx="0" fill="#ffffff" stroke="#c9d0d8" stroke-width="0.8"/>
@@ -482,18 +482,18 @@
 <text x="319" y="941" font-size="9" font-weight="normal" text-anchor="start" fill="#4a5560">4,080 after profit</text>
 <rect x="444" y="922" width="124" height="22" rx="5" fill="#dcf3e0" stroke="#2e8540" stroke-width="1.3"/>
 <text x="451" y="931" font-size="9.5" font-weight="bold" text-anchor="start" fill="#2e8540">LoRa</text>
-<text x="451" y="941" font-size="9" font-weight="normal" text-anchor="start" fill="#4a5560">3,466 after profit</text>
-<rect x="590" y="927" width="110.96422157756598" height="12" rx="0" fill="#33414f" stroke="#33414f" stroke-width="0"/>
-<rect x="700.9642215775659" y="927" width="55.48211078878299" height="12" rx="0" fill="#8fa1b3" stroke="#8fa1b3" stroke-width="0"/>
-<rect x="756.4463323663489" y="927" width="29.280499856546275" height="12" rx="0" fill="#c46a00" stroke="#c46a00" stroke-width="0"/>
-<rect x="785.7268322228952" y="927" width="58.71804966686858" height="12" rx="0" fill="#e9b872" stroke="#e9b872" stroke-width="0"/>
-<text x="1018" y="937.0" font-size="10.5" font-weight="normal" text-anchor="end" fill="#1b1f24">6,253</text>
-<text x="1130" y="937.0" font-size="10.5" font-weight="normal" text-anchor="end" fill="#1b1f24">3,126</text>
-<text x="1222" y="937.0" font-size="10.5" font-weight="normal" text-anchor="end" fill="#1b1f24">9,380</text>
+<text x="451" y="941" font-size="9" font-weight="normal" text-anchor="start" fill="#4a5560">3,955 after profit</text>
+<rect x="590" y="927" width="112.49302853059291" height="12" rx="0" fill="#33414f" stroke="#33414f" stroke-width="0"/>
+<rect x="702.4930285305929" y="927" width="56.246514265296454" height="12" rx="0" fill="#8fa1b3" stroke="#8fa1b3" stroke-width="0"/>
+<rect x="758.7395427958894" y="927" width="28.53836055896038" height="12" rx="0" fill="#c46a00" stroke="#c46a00" stroke-width="0"/>
+<rect x="787.2779033548497" y="927" width="59.18337100645492" height="12" rx="0" fill="#e9b872" stroke="#e9b872" stroke-width="0"/>
+<text x="1018" y="937.0" font-size="10.5" font-weight="normal" text-anchor="end" fill="#1b1f24">6,504</text>
+<text x="1130" y="937.0" font-size="10.5" font-weight="normal" text-anchor="end" fill="#1b1f24">3,252</text>
+<text x="1222" y="937.0" font-size="10.5" font-weight="normal" text-anchor="end" fill="#1b1f24">9,756</text>
 <text x="1312" y="937.0" font-size="10.5" font-weight="normal" text-anchor="end" fill="#1b1f24">1,650</text>
-<text x="1424" y="937.0" font-size="10.5" font-weight="bold" text-anchor="end" fill="#1b1f24">11,030</text>
-<text x="1512" y="937.0" font-size="10.5" font-weight="normal" text-anchor="end" fill="#1b1f24">3,309</text>
-<text x="1632" y="937.0" font-size="12" font-weight="bold" text-anchor="end" fill="#1b1f24">14,338</text>
+<text x="1424" y="937.0" font-size="10.5" font-weight="bold" text-anchor="end" fill="#1b1f24">11,406</text>
+<text x="1512" y="937.0" font-size="10.5" font-weight="normal" text-anchor="end" fill="#1b1f24">3,422</text>
+<text x="1632" y="937.0" font-size="12" font-weight="bold" text-anchor="end" fill="#1b1f24">14,828</text>
 <line x1="580" y1="918" x2="580" y2="948" stroke="#5a6470" stroke-width="1.2"/>
 <line x1="934" y1="918" x2="934" y2="948" stroke="#5a6470" stroke-width="1.2"/>
 <rect x="40" y="948" width="1600" height="30" rx="0" fill="#f6f8fa" stroke="#c9d0d8" stroke-width="0.8"/>
@@ -508,18 +508,18 @@
 <text x="319" y="971" font-size="9" font-weight="normal" text-anchor="start" fill="#4a5560">4,080 after profit</text>
 <rect x="444" y="952" width="124" height="22" rx="5" fill="#dcf3e0" stroke="#2e8540" stroke-width="1.3"/>
 <text x="451" y="961" font-size="9.5" font-weight="bold" text-anchor="start" fill="#2e8540">LoRa</text>
-<text x="451" y="971" font-size="9" font-weight="normal" text-anchor="start" fill="#4a5560">3,466 after profit</text>
-<rect x="590" y="957" width="95.86258195458362" height="12" rx="0" fill="#33414f" stroke="#33414f" stroke-width="0"/>
-<rect x="685.8625819545837" y="957" width="47.93129097729181" height="12" rx="0" fill="#8fa1b3" stroke="#8fa1b3" stroke-width="0"/>
-<rect x="733.7938729318755" y="957" width="20.40762111213831" height="12" rx="0" fill="#c46a00" stroke="#c46a00" stroke-width="0"/>
-<rect x="754.2014940440138" y="957" width="49.260448213204114" height="12" rx="0" fill="#e9b872" stroke="#e9b872" stroke-width="0"/>
-<text x="1018" y="967.0" font-size="10.5" font-weight="normal" text-anchor="end" fill="#1b1f24">5,402</text>
-<text x="1130" y="967.0" font-size="10.5" font-weight="normal" text-anchor="end" fill="#1b1f24">2,701</text>
-<text x="1222" y="967.0" font-size="10.5" font-weight="normal" text-anchor="end" fill="#1b1f24">8,103</text>
+<text x="451" y="971" font-size="9" font-weight="normal" text-anchor="start" fill="#4a5560">3,955 after profit</text>
+<rect x="590" y="957" width="97.7741528726079" height="12" rx="0" fill="#33414f" stroke="#33414f" stroke-width="0"/>
+<rect x="687.7741528726079" y="957" width="48.88707643630395" height="12" rx="0" fill="#8fa1b3" stroke="#8fa1b3" stroke-width="0"/>
+<rect x="736.6612293089119" y="957" width="19.890372510790566" height="12" rx="0" fill="#c46a00" stroke="#c46a00" stroke-width="0"/>
+<rect x="756.5516018197025" y="957" width="49.96548054591072" height="12" rx="0" fill="#e9b872" stroke="#e9b872" stroke-width="0"/>
+<text x="1018" y="967.0" font-size="10.5" font-weight="normal" text-anchor="end" fill="#1b1f24">5,653</text>
+<text x="1130" y="967.0" font-size="10.5" font-weight="normal" text-anchor="end" fill="#1b1f24">2,826</text>
+<text x="1222" y="967.0" font-size="10.5" font-weight="normal" text-anchor="end" fill="#1b1f24">8,480</text>
 <text x="1312" y="967.0" font-size="10.5" font-weight="normal" text-anchor="end" fill="#1b1f24">1,150</text>
-<text x="1424" y="967.0" font-size="10.5" font-weight="bold" text-anchor="end" fill="#1b1f24">9,253</text>
-<text x="1512" y="967.0" font-size="10.5" font-weight="normal" text-anchor="end" fill="#1b1f24">2,776</text>
-<text x="1632" y="967.0" font-size="12" font-weight="bold" text-anchor="end" fill="#1b1f24">12,029</text>
+<text x="1424" y="967.0" font-size="10.5" font-weight="bold" text-anchor="end" fill="#1b1f24">9,630</text>
+<text x="1512" y="967.0" font-size="10.5" font-weight="normal" text-anchor="end" fill="#1b1f24">2,889</text>
+<text x="1632" y="967.0" font-size="12" font-weight="bold" text-anchor="end" fill="#1b1f24">12,518</text>
 <line x1="580" y1="948" x2="580" y2="978" stroke="#5a6470" stroke-width="1.2"/>
 <line x1="934" y1="948" x2="934" y2="978" stroke="#5a6470" stroke-width="1.2"/>
 <rect x="40" y="978" width="1600" height="24" rx="0" fill="#e1e7ee" stroke="#c9d0d8" stroke-width="0.8"/>
@@ -538,18 +538,18 @@
 <text x="319" y="1025" font-size="9" font-weight="normal" text-anchor="start" fill="#4a5560">4,080 after profit</text>
 <rect x="444" y="1006" width="124" height="22" rx="5" fill="#dcf3e0" stroke="#2e8540" stroke-width="1.3"/>
 <text x="451" y="1015" font-size="9.5" font-weight="bold" text-anchor="start" fill="#2e8540">LoRa</text>
-<text x="451" y="1025" font-size="9" font-weight="normal" text-anchor="start" fill="#4a5560">3,466 after profit</text>
-<rect x="590" y="1011" width="142.88883929994583" height="12" rx="0" fill="#33414f" stroke="#33414f" stroke-width="0"/>
-<rect x="732.8888392999459" y="1011" width="71.44441964997291" height="12" rx="0" fill="#8fa1b3" stroke="#8fa1b3" stroke-width="0"/>
-<rect x="804.3332589499188" y="1011" width="42.58981797315822" height="12" rx="0" fill="#c46a00" stroke="#c46a00" stroke-width="0"/>
-<rect x="846.923076923077" y="1011" width="77.0769230769231" height="12" rx="0" fill="#e9b872" stroke="#e9b872" stroke-width="0"/>
-<text x="1018" y="1021.0" font-size="10.5" font-weight="normal" text-anchor="end" fill="#1b1f24">8,052</text>
-<text x="1130" y="1021.0" font-size="10.5" font-weight="normal" text-anchor="end" fill="#1b1f24">4,026</text>
-<text x="1222" y="1021.0" font-size="10.5" font-weight="normal" text-anchor="end" fill="#1b1f24">12,078</text>
+<text x="451" y="1025" font-size="9" font-weight="normal" text-anchor="start" fill="#4a5560">3,955 after profit</text>
+<rect x="590" y="1011" width="143.6084895279079" height="12" rx="0" fill="#33414f" stroke="#33414f" stroke-width="0"/>
+<rect x="733.6084895279079" y="1011" width="71.80424476395395" height="12" rx="0" fill="#8fa1b3" stroke="#8fa1b3" stroke-width="0"/>
+<rect x="805.4127342918619" y="1011" width="41.510342631215096" height="12" rx="0" fill="#c46a00" stroke="#c46a00" stroke-width="0"/>
+<rect x="846.9230769230769" y="1011" width="77.0769230769231" height="12" rx="0" fill="#e9b872" stroke="#e9b872" stroke-width="0"/>
+<text x="1018" y="1021.0" font-size="10.5" font-weight="normal" text-anchor="end" fill="#1b1f24">8,303</text>
+<text x="1130" y="1021.0" font-size="10.5" font-weight="normal" text-anchor="end" fill="#1b1f24">4,152</text>
+<text x="1222" y="1021.0" font-size="10.5" font-weight="normal" text-anchor="end" fill="#1b1f24">12,454</text>
 <text x="1312" y="1021.0" font-size="10.5" font-weight="normal" text-anchor="end" fill="#1b1f24">2,400</text>
-<text x="1424" y="1021.0" font-size="10.5" font-weight="bold" text-anchor="end" fill="#1b1f24">14,478</text>
-<text x="1512" y="1021.0" font-size="10.5" font-weight="normal" text-anchor="end" fill="#1b1f24">4,343</text>
-<text x="1632" y="1021.0" font-size="12" font-weight="bold" text-anchor="end" fill="#1b1f24">18,821</text>
+<text x="1424" y="1021.0" font-size="10.5" font-weight="bold" text-anchor="end" fill="#1b1f24">14,854</text>
+<text x="1512" y="1021.0" font-size="10.5" font-weight="normal" text-anchor="end" fill="#1b1f24">4,456</text>
+<text x="1632" y="1021.0" font-size="12" font-weight="bold" text-anchor="end" fill="#1b1f24">19,311</text>
 <line x1="580" y1="1002" x2="580" y2="1032" stroke="#5a6470" stroke-width="1.2"/>
 <line x1="934" y1="1002" x2="934" y2="1032" stroke="#5a6470" stroke-width="1.2"/>
 <rect x="40" y="446" width="1600" height="586" rx="0" fill="none" stroke="#5a6470" stroke-width="1.2"/>

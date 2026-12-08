@@ -6,7 +6,7 @@
 <text x="40" y="80" font-size="12.5" font-weight="normal" text-anchor="start" fill="#4a5560">Line items at 100 units, INR — estimates from research R02–R22 (research price × 1.3 until 100-unit quotes exist); ESTIMATE / UNVERIFIED items still need a</text>
 <text x="40" y="96" font-size="12.5" font-weight="normal" text-anchor="start" fill="#4a5560">quote. Fieldbus controller after the 2026-11-19 cost-down.</text>
 <text x="1640" y="58" font-size="16" font-weight="bold" text-anchor="end" fill="#1b1f24">Universal Controller</text>
-<text x="1640" y="82" font-size="12" font-weight="normal" text-anchor="end" fill="#4a5560">Draft C.34 · 2026-12-03 · PRD 0.7 · prices at 100 units</text>
+<text x="1640" y="82" font-size="12" font-weight="normal" text-anchor="end" fill="#4a5560">Draft C.36 · 2026-12-08 · PRD 0.7 · prices at 100 units</text>
 <rect x="40.0" y="118" width="517.3333333333334" height="569" rx="0" fill="#ffffff" stroke="#2f5fb3" stroke-width="1.4"/>
 <rect x="40.0" y="118" width="517.3333333333334" height="28" rx="0" fill="#dbe8ff" stroke="#2f5fb3" stroke-width="1.4"/>
 <text x="50.0" y="137" font-size="12" font-weight="bold" text-anchor="start" fill="#2f5fb3">Fieldbus controller — with Ethernet · all lines ESTIMATE</text>
@@ -124,60 +124,59 @@
 <line x1="589.3333333333334" y1="679" x2="1090.6666666666667" y2="679" stroke="#c9d0d8" stroke-width="1"/>
 <text x="591.3333333333334" y="695" font-size="10" font-weight="bold" text-anchor="start" fill="#1b1f24">Total</text>
 <text x="1088.6666666666667" y="695" font-size="10" font-weight="bold" text-anchor="end" fill="#1b1f24">1,959</text>
-<rect x="1122.6666666666667" y="118" width="517.3333333333334" height="373" rx="0" fill="#ffffff" stroke="#2e8540" stroke-width="1.4"/>
+<rect x="1122.6666666666667" y="118" width="517.3333333333334" height="324" rx="0" fill="#ffffff" stroke="#2e8540" stroke-width="1.4"/>
 <rect x="1122.6666666666667" y="118" width="517.3333333333334" height="28" rx="0" fill="#dcf3e0" stroke="#2e8540" stroke-width="1.4"/>
-<text x="1132.6666666666667" y="137" font-size="12" font-weight="bold" text-anchor="start" fill="#2e8540">LoRa</text>
-<text x="1630.0" y="137" font-size="10.5" font-weight="bold" text-anchor="end" fill="#2e8540">BOM 1,644</text>
-<text x="1132.6666666666667" y="163" font-size="10" font-weight="normal" text-anchor="start" fill="#1b1f24">RAK3172-TE-8-SM-NI pre-certified radio module, option 1 (owner,</text>
-<text x="1132.6666666666667" y="176" font-size="10" font-weight="normal" text-anchor="start" fill="#1b1f24">2026-12-03): STM32WLE5CC, ±0.5 ppm TCXO, RF switch and matching inside,</text>
-<text x="1132.6666666666667" y="189" font-size="10" font-weight="normal" text-anchor="start" fill="#1b1f24">stamp pads, India WPC ETA; −TE price not seen, −T at LCSC ≈ 856 used</text>
-<text x="1132.6666666666667" y="202" font-size="10" font-weight="normal" text-anchor="start" fill="#1b1f24">(ESTIMATE)</text>
-<text x="1630.0" y="163" font-size="10" font-weight="normal" text-anchor="end" fill="#1b1f24">860</text>
-<text x="1132.6666666666667" y="219" font-size="10" font-weight="normal" text-anchor="start" fill="#1b1f24">16 MB SPI NOR (W25Q128 class): own OTA slot + LittleFS data log, deep</text>
-<text x="1132.6666666666667" y="232" font-size="10" font-weight="normal" text-anchor="start" fill="#1b1f24">power-down ≈ 1 µA (owner, 2026-12-03: kept; ESTIMATE)</text>
-<text x="1630.0" y="219" font-size="10" font-weight="normal" text-anchor="end" fill="#1b1f24">45</text>
-<text x="1132.6666666666667" y="249" font-size="10" font-weight="normal" text-anchor="start" fill="#1b1f24">Power stage on the module PCB: buck 5–32 V → 5 V + 3.3 V LDO, TVS,</text>
-<text x="1132.6666666666667" y="262" font-size="10" font-weight="normal" text-anchor="start" fill="#1b1f24">reverse FET, PTC fuse, Schottky OR (ESTIMATE)</text>
-<text x="1630.0" y="249" font-size="10" font-weight="normal" text-anchor="end" fill="#1b1f24">85</text>
-<text x="1132.6666666666667" y="279" font-size="10" font-weight="normal" text-anchor="start" fill="#1b1f24">External antenna + SMA for long range (owner: &quot;high throughput long</text>
-<text x="1132.6666666666667" y="292" font-size="10" font-weight="normal" text-anchor="start" fill="#1b1f24">range&quot;)</text>
-<text x="1630.0" y="279" font-size="10" font-weight="normal" text-anchor="end" fill="#1b1f24">78</text>
-<text x="1132.6666666666667" y="309" font-size="10" font-weight="normal" text-anchor="start" fill="#1b1f24">4-pin bus connectors + bridge share + RS-485 bus transceiver + ESD</text>
-<text x="1132.6666666666667" y="322" font-size="10" font-weight="normal" text-anchor="start" fill="#1b1f24">(ESTIMATE)</text>
-<text x="1630.0" y="309" font-size="10" font-weight="normal" text-anchor="end" fill="#1b1f24">59</text>
-<text x="1132.6666666666667" y="339" font-size="10" font-weight="normal" text-anchor="start" fill="#1b1f24">PCB 2-layer (was 4-layer), passives (ESTIMATE)</text>
-<text x="1630.0" y="339" font-size="10" font-weight="normal" text-anchor="end" fill="#1b1f24">78</text>
-<text x="1132.6666666666667" y="356" font-size="10" font-weight="normal" text-anchor="start" fill="#1b1f24">Enclosure 45 mm, Indian ABS at the volume-quote target (ESTIMATE)</text>
-<text x="1630.0" y="356" font-size="10" font-weight="normal" text-anchor="end" fill="#1b1f24">100</text>
-<text x="1132.6666666666667" y="373" font-size="10" font-weight="normal" text-anchor="start" fill="#1b1f24">Node IO, inputs (owner, 2026-12-03: 4 DI, 2 AI, direct IOs only): RS-485</text>
-<text x="1132.6666666666667" y="386" font-size="10" font-weight="normal" text-anchor="start" fill="#1b1f24">+ 4 DI (single optocouplers) + 2 AI 0–10 V / 4–20 mA (dual op-amp, range</text>
-<text x="1132.6666666666667" y="399" font-size="10" font-weight="normal" text-anchor="start" fill="#1b1f24">set by solder jumpers, no external reference), fixed terminals (ESTIMATE)</text>
-<text x="1630.0" y="373" font-size="10" font-weight="normal" text-anchor="end" fill="#1b1f24">145</text>
-<text x="1132.6666666666667" y="416" font-size="10" font-weight="normal" text-anchor="start" fill="#1b1f24">4 DO 24 V high-side (owner, 2026-11-19: remote switching, low power — no</text>
-<text x="1132.6666666666667" y="429" font-size="10" font-weight="normal" text-anchor="start" fill="#1b1f24">relays): 1× TI TPS274160B quad (LCSC USD 1.53 at 100), µA standby, loads</text>
-<text x="1132.6666666666667" y="442" font-size="10" font-weight="normal" text-anchor="start" fill="#1b1f24">fed from the field 24 V, EN pull-downs (no external watchdog or AND gate,</text>
-<text x="1132.6666666666667" y="455" font-size="10" font-weight="normal" text-anchor="start" fill="#1b1f24">owner 2026-12-03), TVS, terminals; no IO LEDs (ESTIMATE)</text>
-<text x="1630.0" y="416" font-size="10" font-weight="normal" text-anchor="end" fill="#1b1f24">194</text>
-<line x1="1130.6666666666667" y1="464" x2="1632.0" y2="464" stroke="#c9d0d8" stroke-width="1"/>
-<text x="1132.6666666666667" y="480" font-size="10" font-weight="bold" text-anchor="start" fill="#1b1f24">Total</text>
-<text x="1630.0" y="480" font-size="10" font-weight="bold" text-anchor="end" fill="#1b1f24">1,644</text>
-<rect x="1122.6666666666667" y="505" width="517.3333333333334" height="158" rx="0" fill="#ffffff" stroke="#c46a00" stroke-width="1.4"/>
-<rect x="1122.6666666666667" y="505" width="517.3333333333334" height="28" rx="0" fill="#ffe8cf" stroke="#c46a00" stroke-width="1.4"/>
-<text x="1132.6666666666667" y="524" font-size="12" font-weight="bold" text-anchor="start" fill="#c46a00">Battery + charger board — optional, per module</text>
-<text x="1630.0" y="524" font-size="10.5" font-weight="bold" text-anchor="end" fill="#c46a00">BOM 205</text>
-<text x="1132.6666666666667" y="550" font-size="10" font-weight="normal" text-anchor="start" fill="#1b1f24">TI BQ25601 charger: power path, no-dropout backup, NTC / JEITA, I²C</text>
-<text x="1132.6666666666667" y="563" font-size="10" font-weight="normal" text-anchor="start" fill="#1b1f24">status, 5 V boost (LCSC USD 0.60 at 100)</text>
-<text x="1630.0" y="550" font-size="10" font-weight="normal" text-anchor="end" fill="#1b1f24">53</text>
-<text x="1132.6666666666667" y="580" font-size="10" font-weight="normal" text-anchor="start" fill="#1b1f24">Cell protector + inductor + passives (ESTIMATE)</text>
-<text x="1630.0" y="580" font-size="10" font-weight="normal" text-anchor="end" fill="#1b1f24">20</text>
-<text x="1132.6666666666667" y="597" font-size="10" font-weight="normal" text-anchor="start" fill="#1b1f24">18650 holder + small PCB + connector (ESTIMATE)</text>
-<text x="1630.0" y="597" font-size="10" font-weight="normal" text-anchor="end" fill="#1b1f24">32</text>
-<text x="1132.6666666666667" y="614" font-size="10" font-weight="normal" text-anchor="start" fill="#1b1f24">18650 Li-ion cell ≈ 3000 mAh, BIS IS 16046 registered (owner: under INR</text>
-<text x="1132.6666666666667" y="627" font-size="10" font-weight="normal" text-anchor="start" fill="#1b1f24">100)</text>
-<text x="1630.0" y="614" font-size="10" font-weight="normal" text-anchor="end" fill="#1b1f24">100</text>
-<line x1="1130.6666666666667" y1="636" x2="1632.0" y2="636" stroke="#c9d0d8" stroke-width="1"/>
-<text x="1132.6666666666667" y="652" font-size="10" font-weight="bold" text-anchor="start" fill="#1b1f24">Total</text>
-<text x="1630.0" y="652" font-size="10" font-weight="bold" text-anchor="end" fill="#1b1f24">205</text>
+<text x="1132.6666666666667" y="137" font-size="12" font-weight="bold" text-anchor="start" fill="#2e8540">LoRa — module BOM, 2026-12-08</text>
+<text x="1630.0" y="137" font-size="10.5" font-weight="bold" text-anchor="end" fill="#2e8540">BOM 1,895</text>
+<text x="1132.6666666666667" y="163" font-size="10" font-weight="normal" text-anchor="start" fill="#1b1f24">RAK3172-T-8-SM-NI radio module (U1), India 8XX band, ±2.5 ppm TCXO, WPC</text>
+<text x="1132.6666666666667" y="176" font-size="10" font-weight="normal" text-anchor="start" fill="#1b1f24">ETA; owner price 500 (2026-12-07); + 0 Ω π-match</text>
+<text x="1630.0" y="163" font-size="10" font-weight="normal" text-anchor="end" fill="#1b1f24">501</text>
+<text x="1132.6666666666667" y="193" font-size="10" font-weight="normal" text-anchor="start" fill="#1b1f24">16 MB SPI NOR W25Q128JV: own OTA slot + LittleFS data log</text>
+<text x="1630.0" y="193" font-size="10" font-weight="normal" text-anchor="end" fill="#1b1f24">45</text>
+<text x="1132.6666666666667" y="210" font-size="10" font-weight="normal" text-anchor="start" fill="#1b1f24">Power stage (D-51): DC IN + USB-C, TVS, PTC, 4 Schottky OR, LMR51420 buck</text>
+<text x="1132.6666666666667" y="223" font-size="10" font-weight="normal" text-anchor="start" fill="#1b1f24">(owner price 75) + 4.7 µH, RT9080 LDO, battery socket</text>
+<text x="1630.0" y="210" font-size="10" font-weight="normal" text-anchor="end" fill="#1b1f24">205</text>
+<text x="1132.6666666666667" y="240" font-size="10" font-weight="normal" text-anchor="start" fill="#1b1f24">Stack bus: 2 Micro-Fit headers, THVD1420, SM712, jumper</text>
+<text x="1630.0" y="240" font-size="10" font-weight="normal" text-anchor="end" fill="#1b1f24">164</text>
+<text x="1132.6666666666667" y="257" font-size="10" font-weight="normal" text-anchor="start" fill="#1b1f24">Field RS-485: THVD1420, SM712, 2 PTC, termination switch, terminal</text>
+<text x="1630.0" y="257" font-size="10" font-weight="normal" text-anchor="end" fill="#1b1f24">100</text>
+<text x="1132.6666666666667" y="274" font-size="10" font-weight="normal" text-anchor="start" fill="#1b1f24">4 DI 24 V: LTV-217 optocouplers, input resistors, diodes, terminal</text>
+<text x="1630.0" y="274" font-size="10" font-weight="normal" text-anchor="end" fill="#1b1f24">58</text>
+<text x="1132.6666666666667" y="291" font-size="10" font-weight="normal" text-anchor="start" fill="#1b1f24">2 AI 0–10 V / 4–20 mA: 0.1 % divider + shunt, 25 mA limiter, TVS, clamps,</text>
+<text x="1132.6666666666667" y="304" font-size="10" font-weight="normal" text-anchor="start" fill="#1b1f24">2 PTC, terminal</text>
+<text x="1630.0" y="291" font-size="10" font-weight="normal" text-anchor="end" fill="#1b1f24">68</text>
+<text x="1132.6666666666667" y="321" font-size="10" font-weight="normal" text-anchor="start" fill="#1b1f24">4 DO 24 V: TI TPS4H160B quad (owner price 150), 5 TVS, terminal</text>
+<text x="1630.0" y="321" font-size="10" font-weight="normal" text-anchor="end" fill="#1b1f24">205</text>
+<text x="1132.6666666666667" y="338" font-size="10" font-weight="normal" text-anchor="start" fill="#1b1f24">Other passives + I²C accessory port (JST SH)</text>
+<text x="1630.0" y="338" font-size="10" font-weight="normal" text-anchor="end" fill="#1b1f24">50</text>
+<text x="1132.6666666666667" y="355" font-size="10" font-weight="normal" text-anchor="start" fill="#1b1f24">PCB 2-layer, ENIG, ≈ 90 × 100 mm, 50 Ω RF trace</text>
+<text x="1630.0" y="355" font-size="10" font-weight="normal" text-anchor="end" fill="#1b1f24">70</text>
+<text x="1132.6666666666667" y="372" font-size="10" font-weight="normal" text-anchor="start" fill="#1b1f24">Antenna 868 MHz 2.8 dBi whip, Seeed 318020269 + SMA jack</text>
+<text x="1630.0" y="372" font-size="10" font-weight="normal" text-anchor="end" fill="#1b1f24">247</text>
+<text x="1132.6666666666667" y="389" font-size="10" font-weight="normal" text-anchor="start" fill="#1b1f24">Enclosure: DIN-rail housing 45 mm, V-0</text>
+<text x="1630.0" y="389" font-size="10" font-weight="normal" text-anchor="end" fill="#1b1f24">100</text>
+<text x="1132.6666666666667" y="406" font-size="10" font-weight="normal" text-anchor="start" fill="#1b1f24">Standoffs + screws, labels, ESD bag, carton</text>
+<text x="1630.0" y="406" font-size="10" font-weight="normal" text-anchor="end" fill="#1b1f24">82</text>
+<line x1="1130.6666666666667" y1="415" x2="1632.0" y2="415" stroke="#c9d0d8" stroke-width="1"/>
+<text x="1132.6666666666667" y="431" font-size="10" font-weight="bold" text-anchor="start" fill="#1b1f24">Total</text>
+<text x="1630.0" y="431" font-size="10" font-weight="bold" text-anchor="end" fill="#1b1f24">1,895</text>
+<rect x="1122.6666666666667" y="456" width="517.3333333333334" height="158" rx="0" fill="#ffffff" stroke="#c46a00" stroke-width="1.4"/>
+<rect x="1122.6666666666667" y="456" width="517.3333333333334" height="28" rx="0" fill="#ffe8cf" stroke="#c46a00" stroke-width="1.4"/>
+<text x="1132.6666666666667" y="475" font-size="12" font-weight="bold" text-anchor="start" fill="#c46a00">Battery + charger board — optional, per module</text>
+<text x="1630.0" y="475" font-size="10.5" font-weight="bold" text-anchor="end" fill="#c46a00">BOM 205</text>
+<text x="1132.6666666666667" y="501" font-size="10" font-weight="normal" text-anchor="start" fill="#1b1f24">TI BQ25601 charger: power path, no-dropout backup, NTC / JEITA, I²C</text>
+<text x="1132.6666666666667" y="514" font-size="10" font-weight="normal" text-anchor="start" fill="#1b1f24">status, 5 V boost (LCSC USD 0.60 at 100)</text>
+<text x="1630.0" y="501" font-size="10" font-weight="normal" text-anchor="end" fill="#1b1f24">53</text>
+<text x="1132.6666666666667" y="531" font-size="10" font-weight="normal" text-anchor="start" fill="#1b1f24">Cell protector + inductor + passives (ESTIMATE)</text>
+<text x="1630.0" y="531" font-size="10" font-weight="normal" text-anchor="end" fill="#1b1f24">20</text>
+<text x="1132.6666666666667" y="548" font-size="10" font-weight="normal" text-anchor="start" fill="#1b1f24">18650 holder + small PCB + connector (ESTIMATE)</text>
+<text x="1630.0" y="548" font-size="10" font-weight="normal" text-anchor="end" fill="#1b1f24">32</text>
+<text x="1132.6666666666667" y="565" font-size="10" font-weight="normal" text-anchor="start" fill="#1b1f24">18650 Li-ion cell ≈ 3000 mAh, BIS IS 16046 registered (owner: under INR</text>
+<text x="1132.6666666666667" y="578" font-size="10" font-weight="normal" text-anchor="start" fill="#1b1f24">100)</text>
+<text x="1630.0" y="565" font-size="10" font-weight="normal" text-anchor="end" fill="#1b1f24">100</text>
+<line x1="1130.6666666666667" y1="587" x2="1632.0" y2="587" stroke="#c9d0d8" stroke-width="1"/>
+<text x="1132.6666666666667" y="603" font-size="10" font-weight="bold" text-anchor="start" fill="#1b1f24">Total</text>
+<text x="1630.0" y="603" font-size="10" font-weight="bold" text-anchor="end" fill="#1b1f24">205</text>
 <text x="40" y="738" font-size="14" font-weight="bold" text-anchor="start" fill="#1b1f24">Second Fieldbus model, options and the adapter</text>
 <rect x="40" y="748" width="1600" height="30" rx="0" fill="#23303d" stroke="#23303d" stroke-width="1.4"/>
 <text x="48" y="767.0" font-size="10.5" font-weight="bold" text-anchor="start" fill="#ffffff">Item</text>
@@ -218,11 +217,11 @@
 <text x="1632" y="872" font-size="10" font-weight="bold" text-anchor="end" fill="#1b1f24">953</text>
 <rect x="40" y="891" width="1600" height="33" rx="0" fill="#ffffff" stroke="#c9d0d8" stroke-width="0.8"/>
 <text x="48" y="905" font-size="10" font-weight="bold" text-anchor="start" fill="#1b1f24">Seeed Wio-E5 radio module — LoRa, option 2</text>
-<text x="378" y="905" font-size="10" font-weight="normal" text-anchor="start" fill="#1b1f24">Seeed Wio-E5 / LoRa-E5 HF 317990687 (STM32WLE5JC, TCXO, +22 dBm, India WPC ETA; ≈ 16–18 IO, 1 ADC): DigiKey India ≈ 676 vs ≈ 860 (ESTIMATE; tape-and-reel</text>
-<text x="378" y="918" font-size="10" font-weight="normal" text-anchor="start" fill="#1b1f24">317990829 ≈ 1,003) — −184</text>
-<text x="1412" y="905" font-size="10" font-weight="normal" text-anchor="end" fill="#1b1f24">−184</text>
-<text x="1522" y="905" font-size="10" font-weight="normal" text-anchor="end" fill="#1b1f24">−276</text>
-<text x="1632" y="905" font-size="10" font-weight="bold" text-anchor="end" fill="#1b1f24">−359</text>
+<text x="378" y="905" font-size="10" font-weight="normal" text-anchor="start" fill="#1b1f24">Seeed Wio-E5 / LoRa-E5 HF 317990687 (STM32WLE5JC, TCXO, +22 dBm, India WPC ETA; ≈ 16–18 IO, 1 ADC): DigiKey India ≈ 676 vs RAK3172-T owner price 500 (ESTIMATE;</text>
+<text x="378" y="918" font-size="10" font-weight="normal" text-anchor="start" fill="#1b1f24">tape-and-reel 317990829 ≈ 1,003) — 176</text>
+<text x="1412" y="905" font-size="10" font-weight="normal" text-anchor="end" fill="#1b1f24">176</text>
+<text x="1522" y="905" font-size="10" font-weight="normal" text-anchor="end" fill="#1b1f24">264</text>
+<text x="1632" y="905" font-size="10" font-weight="bold" text-anchor="end" fill="#1b1f24">343</text>
 <rect x="40" y="924" width="1600" height="20" rx="0" fill="#f6f8fa" stroke="#c9d0d8" stroke-width="0.8"/>
 <text x="48" y="938" font-size="10" font-weight="bold" text-anchor="start" fill="#1b1f24">Adapter 12 V 18 W — one per stack, bought in</text>
 <text x="378" y="938" font-size="10" font-weight="normal" text-anchor="start" fill="#1b1f24">Certified 12 V 18 W adapter (UNVERIFIED) — 520</text>
@@ -267,13 +266,13 @@
 <text x="802" y="1171.0" font-size="10" font-weight="bold" text-anchor="end" fill="#1b1f24">−1,123</text>
 <text x="940" y="978" font-size="14" font-weight="bold" text-anchor="start" fill="#1b1f24">Notes</text>
 <text x="940" y="1000" font-size="10" font-weight="normal" text-anchor="start" fill="#1b1f24">• LoRa selling price INR 1,600 (owner, 2026-11-19), read as price after profit without battery board and adapter: needs</text>
-<text x="952" y="1013.2" font-size="10" font-weight="normal" text-anchor="start" fill="#1b1f24">a BOM of ≤ INR 687 at 100 pcs, now 1,644 — a 58 % cut. Owner BOM target (2026-12-03): ≤ INR 1,000 at 100 pcs — 644</text>
-<text x="952" y="1026.4" font-size="10" font-weight="normal" text-anchor="start" fill="#1b1f24">over.</text>
-<text x="940" y="1039.6000000000001" font-size="10" font-weight="normal" text-anchor="start" fill="#1b1f24">• Fieldbus controller, two models (owner, 2026-11-25), incl. power stage and enclosure: with Ethernet 2,650, without</text>
-<text x="952" y="1052.8000000000002" font-size="10" font-weight="normal" text-anchor="start" fill="#1b1f24">Ethernet 2,530 (spreadsheet ranges 2,650–2,700 / 2,530–2,590) — over the INR 2,000 limit by 530–650.</text>
-<text x="940" y="1066.0000000000002" font-size="10" font-weight="normal" text-anchor="start" fill="#1b1f24">• MCU cards: STM32C5A3 standard; STM32H573 (PSA L3), Renesas RA6M4 (classic CAN) or RA6M5 (CAN-FD) as options. Motor</text>
-<text x="952" y="1079.2000000000003" font-size="10" font-weight="normal" text-anchor="start" fill="#1b1f24">control on a separate card (D-41). LoRa on a radio module (2026-12-03): RAK3172-TE, Wio-E5 option 2; 4 DI + 2 AI + 4</text>
-<text x="952" y="1092.4000000000003" font-size="10" font-weight="normal" text-anchor="start" fill="#1b1f24">DO + RS-485 on direct pins, 16 MB NOR — BOM 1,644.</text>
+<text x="952" y="1013.2" font-size="10" font-weight="normal" text-anchor="start" fill="#1b1f24">a BOM of ≤ INR 687 at 100 pcs, now 1,895 — a 64 % cut. Owner BOM target (2026-12-03): ≤ INR 1,000 — 895 over.</text>
+<text x="940" y="1026.4" font-size="10" font-weight="normal" text-anchor="start" fill="#1b1f24">• Fieldbus controller, two models (owner, 2026-11-25), incl. power stage and enclosure: with Ethernet 2,650, without</text>
+<text x="952" y="1039.6000000000001" font-size="10" font-weight="normal" text-anchor="start" fill="#1b1f24">Ethernet 2,530 (spreadsheet ranges 2,650–2,700 / 2,530–2,590) — over the INR 2,000 limit by 530–650.</text>
+<text x="940" y="1052.8000000000002" font-size="10" font-weight="normal" text-anchor="start" fill="#1b1f24">• MCU cards: STM32C5A3 standard; STM32H573 (PSA L3), Renesas RA6M4 (classic CAN) or RA6M5 (CAN-FD) as options. Motor</text>
+<text x="952" y="1066.0000000000002" font-size="10" font-weight="normal" text-anchor="start" fill="#1b1f24">control on a separate card (D-41). LoRa (RAK3172-T, Wio-E5 option 2; 4 DI + 2 AI + 4 DO + RS-485, 16 MB NOR): BOM</text>
+<text x="952" y="1079.2000000000003" font-size="10" font-weight="normal" text-anchor="start" fill="#1b1f24">1,895 from its module BOM (2026-12-08; ESTIMATE except owner prices); battery build + 367 (LoRa battery board 267 +</text>
+<text x="952" y="1092.4000000000003" font-size="10" font-weight="normal" text-anchor="start" fill="#1b1f24">cell 100; generic 205).</text>
 <text x="940" y="1105.6000000000004" font-size="10" font-weight="normal" text-anchor="start" fill="#1b1f24">• Tip — every module: this is a high-volume product, so negotiate the big parts with distributors (modem, ESP32-C6</text>
 <text x="952" y="1118.8000000000004" font-size="10" font-weight="normal" text-anchor="start" fill="#1b1f24">module, MCUs, isolated transceivers, enclosures); the BOMs here are still research prices × 1.3 at 100 units.</text>
 <text x="940" y="1132.0000000000005" font-size="10" font-weight="normal" text-anchor="start" fill="#1b1f24">• Adapter (owner, 2026-11-18): one 12 V 18 W adapter per stack or standalone module; a full 4-module stack peaks at ≈</text>

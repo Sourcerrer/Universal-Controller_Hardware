@@ -10,5 +10,6 @@
 | TI_LM74700-Q1_datasheet.pdf | TI LM74700-Q1 | Ideal-diode / reverse-battery controller, 65 V (Rev G) | https://www.ti.com/lit/ds/symlink/lm74700-q1.pdf | 2026-11-14 |
 | TI_TPS2660_datasheet.pdf | TI TPS2660 | 60 V, 2 A industrial eFuse with reverse polarity protection (Rev G) | https://www.ti.com/lit/ds/symlink/tps2660.pdf | 2026-11-14 |
 | MeanWell_IRM-20_datasheet.pdf | Mean Well IRM-20 | 20 W encapsulated PCB AC-DC module | https://www.meanwell.com/Upload/PDF/IRM-20/IRM-20-SPEC.PDF | 2026-11-14 |
+| TI_TPS7A25_datasheet.pdf | TI TPS7A25 | 300 mA, 18 V, 2 uA Iq LDO with power-good (Rev C); LoRa module 3.3 V rail, pin table used for the UC symbol | https://www.ti.com/lit/ds/symlink/tps7a25.pdf | 2026-12-03 |
 
 Not downloaded (read online only, limit of 8 reached): RECOM RAC20-K (https://recom-power.com/pdf/Powerline_AC-DC/RAC20-K.pdf), Mornsun LDE20-20Bxx (https://www.mornsun-power.com/public/uploads/pdf/LDE20-20Bxx.pdf).

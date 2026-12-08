@@ -6,7 +6,7 @@
 <text x="40" y="80" font-size="12.5" font-weight="normal" text-anchor="start" fill="#4a5560">Front view of the device on a DIN rail, each module shown with its cover removed to expose the electronics. Every module has its own enclosure, and works</text>
 <text x="40" y="96" font-size="12.5" font-weight="normal" text-anchor="start" fill="#4a5560">standalone on 5–32 V DC or USB-C 5 V. Each module has its own power stage; an optional plug-in battery + charger board per module. Not to scale.</text>
 <text x="1640" y="58" font-size="16" font-weight="bold" text-anchor="end" fill="#1b1f24">Universal Controller</text>
-<text x="1640" y="82" font-size="12" font-weight="normal" text-anchor="end" fill="#4a5560">Draft C.34 · 2026-12-03 · PRD 0.7 · prices at 100 units</text>
+<text x="1640" y="82" font-size="12" font-weight="normal" text-anchor="end" fill="#4a5560">Draft C.36 · 2026-12-08 · PRD 0.7 · prices at 100 units</text>
 <rect x="202" y="104" width="1242" height="38" rx="4" fill="#33414f" stroke="#33414f" stroke-width="1.4"/>
 <text x="212" y="119" font-size="11" font-weight="bold" text-anchor="start" fill="#ffffff">STACK BUS — 4 pins, inside the enclosures: a 4-pin connector on each side wall, neighbours joined by a bridge plug (part: D-9) · not hot-pluggable</text>
 <text x="212" y="135" font-size="10" font-weight="normal" text-anchor="start" fill="#dfe6ee">BUS_V · GND · RS485_A · RS485_B — half-duplex RS-485 at ≈ 2 Mbit/s, polled by the elected coordinator · page 3</text>
@@ -393,35 +393,36 @@
 <rect x="1351.8" y="834" width="28" height="10" rx="1" fill="#2b3138" stroke="#2b3138" stroke-width="1.4"/>
 <text x="1210" y="865" font-size="10.5" font-weight="bold" text-anchor="start" fill="#c46a00">BATTERY + CHARGER BOARD</text>
 <text x="1210" y="881" font-size="9" font-weight="normal" text-anchor="start" fill="#7a4a10">plug-in, optional (PWR-2) →</text>
-<rect x="1210" y="362" width="218" height="200.0" rx="6" fill="#ece0ff" stroke="#6b3fb3" stroke-width="1.6"/>
+<rect x="1210" y="362" width="218" height="213.0" rx="6" fill="#ece0ff" stroke="#6b3fb3" stroke-width="1.6"/>
 <text x="1218" y="379" font-size="11.5" font-weight="bold" text-anchor="start" fill="#6b3fb3">LoRa radio + MCU</text>
-<text x="1218" y="393" font-size="10" font-weight="normal" text-anchor="start" fill="#1b1f24">Option 1: RAK3172-TE-8-SM-NI pre-</text>
-<text x="1218" y="406.0" font-size="10" font-weight="normal" text-anchor="start" fill="#1b1f24">certified module (STM32WLE5CC,</text>
-<text x="1218" y="419.0" font-size="10" font-weight="normal" text-anchor="start" fill="#1b1f24">±0.5 ppm TCXO, stamp pads); option</text>
-<text x="1218" y="432.0" font-size="10" font-weight="normal" text-anchor="start" fill="#1b1f24">2: Seeed Wio-E5 (STM32WLE5JC; 1</text>
-<text x="1218" y="445.0" font-size="10" font-weight="normal" text-anchor="start" fill="#1b1f24">ADC — 1 AI only)</text>
-<text x="1218" y="458.0" font-size="10" font-weight="normal" text-anchor="start" fill="#1b1f24">Our own firmware over SWD (no AT</text>
-<text x="1218" y="471.0" font-size="10" font-weight="normal" text-anchor="start" fill="#1b1f24">firmware) · 50 Ω trace to the SMA</text>
-<text x="1218" y="484.0" font-size="10" font-weight="normal" text-anchor="start" fill="#1b1f24">Private star network; firmware</text>
-<text x="1218" y="497.0" font-size="10" font-weight="normal" text-anchor="start" fill="#1b1f24">enforces India e.r.p. limits</text>
-<text x="1218" y="510.0" font-size="10" font-weight="normal" text-anchor="start" fill="#1b1f24">Adaptive data rate: ≈ 0.3 kbps</text>
-<text x="1218" y="523.0" font-size="10" font-weight="normal" text-anchor="start" fill="#1b1f24">(SF12, longest range) to ≈ 37–62</text>
-<text x="1218" y="536.0" font-size="10" font-weight="normal" text-anchor="start" fill="#1b1f24">kbps (SF5, 500 kHz); FSK to 300</text>
-<text x="1218" y="549.0" font-size="10" font-weight="normal" text-anchor="start" fill="#1b1f24">kbps short range</text>
-<rect x="1210" y="568.0" width="218" height="57.0" rx="6" fill="#eceff3" stroke="#5a6470" stroke-width="1.6"/>
-<text x="1218" y="585.0" font-size="11.5" font-weight="bold" text-anchor="start" fill="#5a6470">OTA and data log</text>
-<text x="1218" y="599.0" font-size="10" font-weight="normal" text-anchor="start" fill="#1b1f24">16 MB SPI NOR: OTA image (LoRaWAN</text>
-<text x="1218" y="612.0" font-size="10" font-weight="normal" text-anchor="start" fill="#1b1f24">FUOTA) + LittleFS log</text>
-<rect x="1210" y="631.0" width="218" height="137.0" rx="6" fill="#dcf3e0" stroke="#2e8540" stroke-width="1.6"/>
-<text x="1218" y="648.0" font-size="11.5" font-weight="bold" text-anchor="start" fill="#2e8540">Node IO — on the LoRa module</text>
-<text x="1218" y="663.0" font-size="11.5" font-weight="bold" text-anchor="start" fill="#2e8540">(LORA-6)</text>
-<text x="1218" y="677.0" font-size="10" font-weight="normal" text-anchor="start" fill="#1b1f24">RS-485 · 4 DI 24 V isolated · 2 AI</text>
-<text x="1218" y="690.0" font-size="10" font-weight="normal" text-anchor="start" fill="#1b1f24">0–10 V / 4–20 mA (range by solder</text>
-<text x="1218" y="703.0" font-size="10" font-weight="normal" text-anchor="start" fill="#1b1f24">jumper) · 4 DO 24 V low-power</text>
-<text x="1218" y="716.0" font-size="10" font-weight="normal" text-anchor="start" fill="#1b1f24">high-side (TPS274160B), off by</text>
-<text x="1218" y="729.0" font-size="10" font-weight="normal" text-anchor="start" fill="#1b1f24">default, MCU IWDG resets a hang ·</text>
-<text x="1218" y="742.0" font-size="10" font-weight="normal" text-anchor="start" fill="#1b1f24">no LEDs (owner, 2026-12-03: they</text>
-<text x="1218" y="755.0" font-size="10" font-weight="normal" text-anchor="start" fill="#1b1f24">leak power)</text>
+<text x="1218" y="393" font-size="10" font-weight="normal" text-anchor="start" fill="#1b1f24">Option 1: RAK3172-T-8-SM-NI pre-</text>
+<text x="1218" y="406.0" font-size="10" font-weight="normal" text-anchor="start" fill="#1b1f24">certified module, 8XX band for</text>
+<text x="1218" y="419.0" font-size="10" font-weight="normal" text-anchor="start" fill="#1b1f24">IN865 (STM32WLE5CC, ±2.5 ppm TCXO,</text>
+<text x="1218" y="432.0" font-size="10" font-weight="normal" text-anchor="start" fill="#1b1f24">stamp pads); option 2: Seeed</text>
+<text x="1218" y="445.0" font-size="10" font-weight="normal" text-anchor="start" fill="#1b1f24">Wio-E5 (STM32WLE5JC; 1 ADC — 1 AI</text>
+<text x="1218" y="458.0" font-size="10" font-weight="normal" text-anchor="start" fill="#1b1f24">only)</text>
+<text x="1218" y="471.0" font-size="10" font-weight="normal" text-anchor="start" fill="#1b1f24">Our own firmware over SWD (no AT</text>
+<text x="1218" y="484.0" font-size="10" font-weight="normal" text-anchor="start" fill="#1b1f24">firmware) · 50 Ω trace to the SMA</text>
+<text x="1218" y="497.0" font-size="10" font-weight="normal" text-anchor="start" fill="#1b1f24">Private star network; firmware</text>
+<text x="1218" y="510.0" font-size="10" font-weight="normal" text-anchor="start" fill="#1b1f24">enforces India e.r.p. limits</text>
+<text x="1218" y="523.0" font-size="10" font-weight="normal" text-anchor="start" fill="#1b1f24">Adaptive data rate: ≈ 0.3 kbps</text>
+<text x="1218" y="536.0" font-size="10" font-weight="normal" text-anchor="start" fill="#1b1f24">(SF12, longest range) to ≈ 37–62</text>
+<text x="1218" y="549.0" font-size="10" font-weight="normal" text-anchor="start" fill="#1b1f24">kbps (SF5, 500 kHz); FSK to 300</text>
+<text x="1218" y="562.0" font-size="10" font-weight="normal" text-anchor="start" fill="#1b1f24">kbps short range</text>
+<rect x="1210" y="581.0" width="218" height="57.0" rx="6" fill="#eceff3" stroke="#5a6470" stroke-width="1.6"/>
+<text x="1218" y="598.0" font-size="11.5" font-weight="bold" text-anchor="start" fill="#5a6470">OTA and data log</text>
+<text x="1218" y="612.0" font-size="10" font-weight="normal" text-anchor="start" fill="#1b1f24">16 MB SPI NOR: OTA image (LoRaWAN</text>
+<text x="1218" y="625.0" font-size="10" font-weight="normal" text-anchor="start" fill="#1b1f24">FUOTA) + LittleFS log</text>
+<rect x="1210" y="644.0" width="218" height="137.0" rx="6" fill="#dcf3e0" stroke="#2e8540" stroke-width="1.6"/>
+<text x="1218" y="661.0" font-size="11.5" font-weight="bold" text-anchor="start" fill="#2e8540">Node IO — on the LoRa module</text>
+<text x="1218" y="676.0" font-size="11.5" font-weight="bold" text-anchor="start" fill="#2e8540">(LORA-6)</text>
+<text x="1218" y="690.0" font-size="10" font-weight="normal" text-anchor="start" fill="#1b1f24">RS-485 · 4 DI 24 V isolated · 2 AI</text>
+<text x="1218" y="703.0" font-size="10" font-weight="normal" text-anchor="start" fill="#1b1f24">0–10 V / 4–20 mA (range by solder</text>
+<text x="1218" y="716.0" font-size="10" font-weight="normal" text-anchor="start" fill="#1b1f24">jumper) · 4 DO 24 V high-side</text>
+<text x="1218" y="729.0" font-size="10" font-weight="normal" text-anchor="start" fill="#1b1f24">(TPS4H160B, D-45), off by default,</text>
+<text x="1218" y="742.0" font-size="10" font-weight="normal" text-anchor="start" fill="#1b1f24">MCU IWDG resets a hang · no LEDs</text>
+<text x="1218" y="755.0" font-size="10" font-weight="normal" text-anchor="start" fill="#1b1f24">(owner, 2026-12-03: they leak</text>
+<text x="1218" y="768.0" font-size="10" font-weight="normal" text-anchor="start" fill="#1b1f24">power)</text>
 <rect x="1302.0" y="910" width="34" height="13" rx="6.5" fill="#c9ced3" stroke="#2b3138" stroke-width="1.4"/>
 <text x="1319.0" y="948" font-size="9" font-weight="bold" text-anchor="middle" fill="#2b3138">USB-C 5 V power</text>
 <rect x="1208.0" y="966" width="33.88235294117647" height="24" rx="2" fill="#5b6670" stroke="#2b3138" stroke-width="1.2"/>

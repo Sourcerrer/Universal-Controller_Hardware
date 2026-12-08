@@ -18,7 +18,7 @@ COL = {   # fill, stroke
     "conn":  ("#e4e4e4", "#3a3a3a"),
 }
 INK = "#1b1f24"
-REV = "Draft C.34 · 2026-12-03 · PRD 0.7 · prices at 100 units"
+REV = "Draft C.36 · 2026-12-08 · PRD 0.7 · prices at 100 units"
 
 
 def esc(s):
@@ -210,11 +210,11 @@ def page1():
              front=[("usbc", "USB-C 5 V power")],
              sma=["LoRa 865–868"],
              blocks=[
-                 ("radio", "LoRa radio + MCU", ["Option 1: RAK3172-TE-8-SM-NI pre-certified module (STM32WLE5CC, ±0.5 ppm TCXO, stamp pads); option 2: Seeed Wio-E5 (STM32WLE5JC; 1 ADC — 1 AI only)",
+                 ("radio", "LoRa radio + MCU", ["Option 1: RAK3172-T-8-SM-NI pre-certified module, 8XX band for IN865 (STM32WLE5CC, ±2.5 ppm TCXO, stamp pads); option 2: Seeed Wio-E5 (STM32WLE5JC; 1 ADC — 1 AI only)",
                                                 "Our own firmware over SWD (no AT firmware) · 50 Ω trace to the SMA",
                                                 "Private star network; firmware enforces India e.r.p. limits", "Adaptive data rate: ≈ 0.3 kbps (SF12, longest range) to ≈ 37–62 kbps (SF5, 500 kHz); FSK to 300 kbps short range"], False),
                  ("mem", "OTA and data log", ["16 MB SPI NOR: OTA image (LoRaWAN FUOTA) + LittleFS log"], False),
-                 ("io", "Node IO — on the LoRa module (LORA-6)", ["RS-485 · 4 DI 24 V isolated · 2 AI 0–10 V / 4–20 mA (range by solder jumper) · 4 DO 24 V low-power high-side (TPS274160B), off by default, MCU IWDG resets a hang · no LEDs (owner, 2026-12-03: they leak power)"], False),
+                 ("io", "Node IO — on the LoRa module (LORA-6)", ["RS-485 · 4 DI 24 V isolated · 2 AI 0–10 V / 4–20 mA (range by solder jumper) · 4 DO 24 V high-side (TPS4H160B, D-45), off by default, MCU IWDG resets a hang · no LEDs (owner, 2026-12-03: they leak power)"], False),
              ]),
     ]
     AW, AGAP, GAP = 132, 30, 14
@@ -727,18 +727,22 @@ BOM = {
         ("RS-485 + CAN 2.0, both isolated as standard (owner, 2026-11-19): CA-IS2092W + CA-IS2062A with integrated isolated DC-DC, protection, IO expander, terminals (ESTIMATE)", 558),
         ("Status LED on each of the 16 field IO channels (owner, 2026-11-19; ESTIMATE ≈ INR 1.5 each)", 24),
         ("2 relay outputs (owner, 2026-11-20): SPDT 10 A, 230 VAC / 30 VDC, 5 V coil, Hongfa / Omron / Panasonic 5 kV, INR 40 each at volume (owner, 2026-11-22), driver, 10 A fuse each in a front-access holder at INR 20 (owner, 2026-11-22), 6 terminal poles 300 V (ESTIMATE)", 150)]),
-    "lora": ("LoRa module — remote IO node (owner, 2026-11-19; radio module 2026-12-03)", [
-        ("RAK3172-TE-8-SM-NI pre-certified radio module, option 1 (owner, 2026-12-03): STM32WLE5CC, ±0.5 ppm TCXO, RF switch and matching inside, stamp pads, India WPC ETA; −TE price not seen, −T at LCSC ≈ 856 used (ESTIMATE)", 860),
-        ("16 MB SPI NOR (W25Q128 class): own OTA slot + LittleFS data log, deep power-down ≈ 1 µA (owner, 2026-12-03: kept; ESTIMATE)", 45),
-        ("Power stage on the module PCB: buck 5–32 V → 5 V + 3.3 V LDO, TVS, reverse FET, PTC fuse, Schottky OR (ESTIMATE)", 85),
-        ("External antenna + SMA for long range (owner: \"high throughput long range\")", 78),
-        ("4-pin bus connectors + bridge share + RS-485 bus transceiver + ESD (ESTIMATE)", 59),
-        ("PCB 2-layer (was 4-layer), passives (ESTIMATE)", 78),
-        ("Enclosure 45 mm, Indian ABS at the volume-quote target (ESTIMATE)", 100),
-        ("Node IO, inputs (owner, 2026-12-03: 4 DI, 2 AI, direct IOs only): RS-485 + 4 DI (single optocouplers) + 2 AI 0–10 V / 4–20 mA (dual op-amp, range set by solder jumpers, no external reference), fixed terminals (ESTIMATE)", 145),
-        ("4 DO 24 V high-side (owner, 2026-11-19: remote switching, low power — no relays): 1× TI TPS274160B quad (LCSC USD 1.53 at 100), µA standby, loads fed from the field 24 V, EN pull-downs (no external watchdog or AND gate, owner 2026-12-03), TVS, terminals; no IO LEDs (ESTIMATE)", 194)]),
-    "lora_wio": ("Seeed Wio-E5 instead of RAK3172-TE — LoRa, option 2 (owner, 2026-12-03)", [
-        ("Seeed Wio-E5 / LoRa-E5 HF 317990687 (STM32WLE5JC, TCXO, +22 dBm, India WPC ETA; ≈ 16–18 IO, 1 ADC): DigiKey India ≈ 676 vs ≈ 860 (ESTIMATE; tape-and-reel 317990829 ≈ 1,003)", -184)]),
+    "lora": ("LoRa module — remote IO node, from the module BOM (UC-HW-LoRa bom/lora-full-bom.csv, 2026-12-08: board + module items; battery board separate)", [
+        ("RAK3172-T-8-SM-NI radio module (U1), India 8XX band, ±2.5 ppm TCXO, WPC ETA; owner price 500 (2026-12-07); + 0 Ω π-match", 501),
+        ("16 MB SPI NOR W25Q128JV: own OTA slot + LittleFS data log", 45),
+        ("Power stage (D-51): DC IN + USB-C, TVS, PTC, 4 Schottky OR, LMR51420 buck (owner price 75) + 4.7 µH, RT9080 LDO, battery socket", 205),
+        ("Stack bus: 2 Micro-Fit headers, THVD1420, SM712, jumper", 164),
+        ("Field RS-485: THVD1420, SM712, 2 PTC, termination switch, terminal", 100),
+        ("4 DI 24 V: LTV-217 optocouplers, input resistors, diodes, terminal", 58),
+        ("2 AI 0–10 V / 4–20 mA: 0.1 % divider + shunt, 25 mA limiter, TVS, clamps, 2 PTC, terminal", 68),
+        ("4 DO 24 V: TI TPS4H160B quad (owner price 150), 5 TVS, terminal", 205),
+        ("Other passives + I²C accessory port (JST SH)", 50),
+        ("PCB 2-layer, ENIG, ≈ 90 × 100 mm, 50 Ω RF trace", 70),
+        ("Antenna 868 MHz 2.8 dBi whip, Seeed 318020269 + SMA jack", 247),
+        ("Enclosure: DIN-rail housing 45 mm, V-0", 100),
+        ("Standoffs + screws, labels, ESD bag, carton", 82)]),
+    "lora_wio": ("Seeed Wio-E5 instead of RAK3172-T — LoRa, option 2 (owner, 2026-12-03)", [
+        ("Seeed Wio-E5 / LoRa-E5 HF 317990687 (STM32WLE5JC, TCXO, +22 dBm, India WPC ETA; ≈ 16–18 IO, 1 ADC): DigiKey India ≈ 676 vs RAK3172-T owner price 500 (ESTIMATE; tape-and-reel 317990829 ≈ 1,003)", 176)]),
     "pwr": ("Power stage — now on every module PCB (no separate board)", [
         ("Counted in each module", 0)]),
     "base_pic": ("STM32H573VIT6 MCU card instead of STM32C5A3VGT6 — Fieldbus controller, difference", [
@@ -964,7 +968,7 @@ def page4():
            ("Motor-control card: 2 brushed DC motors (ESTIMATE)", "Fieldbus controller", build_keys(["base_motor"])),
            ("GPS-only modem card (no 4G), dedicated UART link", "Stack, instead of the 4G card", build_keys(["gps"])),
            ("ESP32-C6-WROOM-1-N16 (16 MB) instead of N8", "Wi-Fi + BLE", build_keys(["wifi_n16"])),
-           ("Seeed Wio-E5 instead of RAK3172-TE (option 2)", "LoRa", build_keys(["lora_wio"])),
+           ("Seeed Wio-E5 instead of RAK3172-T (option 2)", "LoRa", build_keys(["lora_wio"])),
            ("Battery + charger board with 18650 cell", "Per module", build_keys(["batt"]))]
     for i, (lab, fits, v) in enumerate(acc):
         pg.rect(xa, ya, aw, 22, ALT if i % 2 == 0 else "#ffffff", GRID, rx=0, sw=0.8)
@@ -1083,7 +1087,7 @@ def page5():
     y0 = 118
     columns = [[("base", "Fieldbus controller — with Ethernet · all lines ESTIMATE", "mcu")],
                [("4g", "4G modem card", "radio"), ("wifi", "Wi-Fi + BLE", "eth")],
-               [("lora", "LoRa", "io"), ("batt", "Battery + charger board — optional, per module", "power")]]
+               [("lora", "LoRa — module BOM, 2026-12-08", "io"), ("batt", "Battery + charger board — optional, per module", "power")]]
     bottom = y0
     for i, col in enumerate(columns):
         yy = y0
@@ -1154,11 +1158,12 @@ def page5():
     lora_ceiling = (TARGET["lora"] / (1 + PROFIT) - ROY_FIXED["lora"]) / (1 + MFG)
     notes = [
         f"LoRa selling price INR 1,600 (owner, 2026-11-19), read as price after profit without battery board and adapter: needs a BOM of ≤ INR {inr(lora_ceiling)} "
-        f"at 100 pcs, now {inr(bom('lora'))} — a {pct((1 - lora_ceiling / bom('lora')) * 100)} cut. Owner BOM target (2026-12-03): ≤ INR 1,000 at 100 pcs — {inr(bom('lora') - 1000)} over.",
+        f"at 100 pcs, now {inr(bom('lora'))} — a {pct((1 - lora_ceiling / bom('lora')) * 100)} cut. Owner BOM target (2026-12-03): ≤ INR 1,000 — {inr(bom('lora') - 1000)} over.",
         f"Fieldbus controller, two models (owner, 2026-11-25), incl. power stage and enclosure: with Ethernet {inr(bom('base'))}, without Ethernet {inr(bom('base_noeth'))} "
         f"(spreadsheet ranges 2,650–2,700 / 2,530–2,590) — over the INR 2,000 limit by {inr(bom('base_noeth') - 2000)}–{inr(bom('base') - 2000)}.",
         "MCU cards: STM32C5A3 standard; STM32H573 (PSA L3), Renesas RA6M4 (classic CAN) or RA6M5 (CAN-FD) as options. Motor control on a separate card (D-41). "
-        f"LoRa on a radio module (2026-12-03): RAK3172-TE, Wio-E5 option 2; 4 DI + 2 AI + 4 DO + RS-485 on direct pins, 16 MB NOR — BOM {inr(bom('lora'))}.",
+        f"LoRa (RAK3172-T, Wio-E5 option 2; 4 DI + 2 AI + 4 DO + RS-485, 16 MB NOR): BOM {inr(bom('lora'))} from its module BOM (2026-12-08; ESTIMATE except owner prices); "
+        "battery build + 367 (LoRa battery board 267 + cell 100; generic 205).",
         "Tip — every module: this is a high-volume product, so negotiate the big parts with distributors (modem, ESP32-C6 module, MCUs, isolated transceivers, enclosures); "
         "the BOMs here are still research prices × 1.3 at 100 units.",
         "Adapter (owner, 2026-11-18): one 12 V 18 W adapter per stack or standalone module; a full 4-module stack peaks at ≈ 13–14 W with charging capped at 0.3 A per battery board.",
@@ -1181,7 +1186,7 @@ def page6():
                                           "Data logging: LittleFS store-and-forward, periodic / change of state, erased after server ACK",
                                           "IO server, Modbus RTU / TCP, CAN-FD (J1939, CANopen), MQTT / HTTPS client, update orchestrator for all modules"]),
         ("Wi-Fi + BLE module", "radio", ["Zephyr on ESP32-C6", "Secure Boot v2, flash encryption, JTAG disabled by eFuse", "OTA and data log in its own ESP32 flash", "Network co-processor: carries encrypted traffic only"]),
-        ("LoRa module", "radio", ["STM32CubeWL + ThreadX or Zephyr on the STM32WLE5 radio module (RAK3172-TE / Wio-E5); our own firmware, no AT firmware", "LoRaWAN 1.0.4 Class A / private star network; firmware enforces India e.r.p. and duty limits", "Node IO: RS-485 + 4 DI + 4 DO + 2 AI", "Own OTA (LoRaWAN FUOTA) and data log in a 16 MB SPI NOR"]),
+        ("LoRa module", "radio", ["STM32CubeWL + ThreadX or Zephyr on the STM32WLE5 radio module (RAK3172-T / Wio-E5); our own firmware, no AT firmware", "LoRaWAN 1.0.4 Class A / private star network; firmware enforces India e.r.p. and duty limits", "Node IO: RS-485 + 4 DI + 4 DO + 2 AI", "Own OTA (LoRaWAN FUOTA) and data log in a 16 MB SPI NOR"]),
         ("4G modem card (Tier 1)", "radio", ["Quectel standard firmware only — no code of ours", "Quectel FOTA for modem updates", "Untrusted pipe: TLS ends in the coordinator (SEC-8)"]),
         ("4G router (Tier 2, standalone)", "eth", ["Linux: Yocto or OpenWrt (R18)", "Secure boot, signed A/B updates (SWUpdate / RAUC or sysupgrade), CIP / LTS kernel", "Router functions: NAT, firewall, VPN, web UI"]),
     ]
@@ -1347,7 +1352,7 @@ def export_costs():
     data = {
         "items": [row("Fieldbus controller with Ethernet", ["base"]), row("Fieldbus controller without Ethernet", ["base_noeth"]), row("4G modem + GPS (EC200U-CN)", ["4g"]), row("Wi-Fi + BLE", ["wifi"]),
                   row("LoRa", ["lora"]), row("Battery + charger board with 18650 cell — optional, per module", ["batt"]), row("Adapter 12 V 18 W — one per stack", ["adapter"])],
-        "options": [delta("STM32H573 card instead of STM32C5A3 (PSA L3)", "Fieldbus controller", ["base_pic"]), delta("Renesas RA6M4 card instead of STM32C5A3 (classic CAN)", "Fieldbus controller", ["base_ra6m4"]), delta("Renesas RA6M5 card instead of STM32C5A3 (CAN-FD)", "Fieldbus controller", ["base_ra6m5"]), delta("Motor-control card: 2 brushed DC motors (ESTIMATE)", "Fieldbus controller", ["base_motor"]), delta("GPS-only modem card (no 4G)", "Stack, instead of the 4G card", ["gps"]), delta("ESP32-C6-WROOM-1-N16 (16 MB) instead of N8", "Wi-Fi + BLE", ["wifi_n16"]), delta("Seeed Wio-E5 instead of RAK3172-TE (option 2)", "LoRa", ["lora_wio"])],
+        "options": [delta("STM32H573 card instead of STM32C5A3 (PSA L3)", "Fieldbus controller", ["base_pic"]), delta("Renesas RA6M4 card instead of STM32C5A3 (classic CAN)", "Fieldbus controller", ["base_ra6m4"]), delta("Renesas RA6M5 card instead of STM32C5A3 (CAN-FD)", "Fieldbus controller", ["base_ra6m5"]), delta("Motor-control card: 2 brushed DC motors (ESTIMATE)", "Fieldbus controller", ["base_motor"]), delta("GPS-only modem card (no 4G)", "Stack, instead of the 4G card", ["gps"]), delta("ESP32-C6-WROOM-1-N16 (16 MB) instead of N8", "Wi-Fi + BLE", ["wifi_n16"]), delta("Seeed Wio-E5 instead of RAK3172-T (option 2)", "LoRa", ["lora_wio"])],
         "systems": [row("Fieldbus controller, standalone", ["base"]),
                     row("4G gateway: Fieldbus controller + 4G + GPS", ["base", "4g"]),
                     row("Wi-Fi gateway: Fieldbus controller + Wi-Fi + BLE", ["base", "wifi"]),

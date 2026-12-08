@@ -93,6 +93,21 @@ A dedicated point-to-point link between a host module and the 4G modem card, sep
 - **Charging:** the host's 5 V rail feeds the charger input. Firmware sets the charger's input current limit to ≤ 0.5 A over I²C (PWR-2, PWR-3).
 - **Backup:** when the input fails, the battery board holds up the host's 5 V rail from the cell through the BQ25601's 5 V boost. The switchover and the current the board can source are still open (S-3). The host must tolerate its buck's output being held up while the buck's input is gone.
 - **Feeding BUS_V in backup** (PWR-4) is open (S-4).
+- **LoRa exception (owner, 2026-12-05: DPPM charger, LMR + RT9080; PRD LORA-4, D-48, D-51):** pin 1 = VCHG, 4.68 V from the LoRa's buck (or USB through a Schottky), present only on external power, into a TI BQ25185 power-path charger on the battery board (DPPM, 4 µA from the cell, cell cut-off 3.0 V); no booster. Pin 2 = VSYS: the charger's SYS output (4.5 V on external power, the cell voltage on battery) back into the LoRa's 3.3 V LDO. With no battery board the LoRa feeds VSYS from VCHG through a Schottky. I²C pins stay free (the BQ25185 has none). Whether the other modules move to the same scheme is for the owner to decide. Battery board for this pin map drafted 2026-12-05 (UC-HW-Battery-Board `battery/`): BQ25185 set to 500 mA input limit, 4.1 V full charge and 497 mA charge, 10 k NTC (charges at ≈ 0–60 °C), DW01A + FS8205A second protection; pin 8 tied to GND, pins 5–7 open. It is not keyed against the standard pin map (S-7).
+
+### 3.4 I²C accessory port (owner, 2026-12-04)
+- Every module with our own MCU (Fieldbus controller, Wi-Fi + BLE, LoRa) brings its I²C bus out on a small 4-pin connector: JST SH 1.0 mm, right angle (SM04B-SRSS-TB or equivalent), in the Qwiic / STEMMA QT pin order. First use: a small I²C display, sold as an accessory.
+- It is the same bus as battery-socket pins 5 / 6 (§3.2), so the host reads the battery board's charger and drives the display on one bus. One pair of 4.7 kΩ pull-ups on the host, nowhere else.
+
+| Pin | Signal | Notes |
+|---|---|---|
+| 1 | GND | |
+| 2 | 3V3 | From the host 3V3 rail; display load ≤ 30 mA (proposed) |
+| 3 | I2C_SDA | 3.3 V, 100 / 400 kHz |
+| 4 | I2C_SCL | |
+
+- **LoRa:** I²C uses RAK3172 pads 9 / 10 (PA12 / PA11, I2C2). BAT_INT_N and BAT_DET_N have no pins there, so firmware polls the charger.
+- **4G modem card and GPS card** have no MCU of ours, so they get no port. Their battery board runs the charger on its hardware defaults (ILIM resistor).
 
 ---
 
@@ -122,6 +137,7 @@ FIELD 24 V ─ Q2 reverse P-FET ─ TVS3 ─ 24V_FIELD (high-side outputs)
   - **D4**, a fourth Schottky. Without it the module's own DC input passes two diodes (D1 then D2), and at a 5 V input the 5 V rail drops to about 4 V.
   - **F2**, a second PTC. Without it a fault inside the module can pull BUS_V down for the whole stack (PWR-6).
   - Together about +INR 10–25 BOM (ESTIMATE).
+- **LoRa (owner, 2026-12-05: no P-FET plus diodes; four-diode OR rejected; D-49, D-51):** DC IN → PTC → bidirectional TVS → one Schottky → BUS_V (stack bus and buck input). USB → one Schottky → VCHG (the charge node), not onto BUS_V, so a USB-powered LoRa does not feed the stack and a 5 V-adapter build can leave the buck and the DC IN parts unfitted. DC IN keeps the Schottky (an ideal-diode controller costs ≈ INR 40–45 more, R39). The Fieldbus controller keeps its reverse-polarity P-FET (owner, 2026-12-05).
 - **USB VBUS** powers only its own module, not the stack. At 5 V a stack fed through two diodes would sit near 4 V (PWR-5: plain USB is for single modules).
 - **Field 0 V** is the module GND, because the high-side outputs are not isolated. The digital inputs are opto-isolated, with their own common.
 - **Power class:** F1 limits the input to about 1.85 A × 32 V ≈ 59 W, inside PS2 (SAF-7).
@@ -132,6 +148,7 @@ FIELD 24 V ─ Q2 reverse P-FET ─ TVS3 ─ 24V_FIELD (high-side outputs)
 | 5V0 | Buck (Fieldbus: TI LMR51420) | 2 A | Relays (6 × 80 mA), AI op-amps, battery-board charging (≤ 0.5 A), I²C port, LDO input; isolated RS-485 / CAN transceivers where their supply range allows |
 | 3V3 | LDO from 5V0 (Fieldbus: TI TLV75733P, DYD package) | 1 A | MCU card, transceiver logic sides, LEDs |
 
+- **LoRa (owner, 2026-12-05: 3.3 V parts only; D-50, D-51):** no 5V0 rail for loads. The LMR51420 makes VCHG = 4.68 V (sensed after its Schottky), the charge supply, only on external power. One LDO, Richtek RT9080-33 (2 µA, 600 mA, TSOT-23-5; Microchip MCP1700 backup on its own unfitted footprint), makes 3V3 from VSYS. 3V3 holds 3.3 V down to a cell of ≈ 3.4 V, then follows the cell; firmware sleeps at VDD < 3.2 V (read with VREFINT).
 - **LDO dissipation** is (5.0 − 3.3) V × I(3V3). At 85 °C ambient and 92.5 °C/W, the junction stays below 125 °C only up to about 0.43 W, which is about 0.25 A. The 3V3 budget is therefore about 0.25 A. Feed the isolated transceivers from 5V0 wherever their supply range allows. If the budget is still exceeded, a second buck for 3V3 is needed (S-5).
 - **5 V input (PWR-5):** the buck is in dropout, and 5V0 sits at about 4.2–4.4 V. Relays (must-operate about 75 %, 3.75 V) still pull in, with less margin. The default 500 mA from USB-C cannot drive 6 relays (R33). Firmware reads the input voltage (VIN_MON) and keeps relays off when it is too low; the threshold is still to set (S-6).
 - **Surge (D-42c, open):** the SMBJ33A clamps at about 53 V, above the LMR51420's 38 V absolute maximum and the TPS274160B's 48 V. The options are a 60 V-class buck, an over-voltage cut-off ahead of the buck, or a lower clamp on the field supply. This is the owner's decision.
@@ -151,6 +168,7 @@ Not written yet; it follows the D-37 fit study.
 | S-2 | 4G link jumper length; the 4G card has to sit next to its host | §2.2 |
 | S-3 | Battery-board backup: switchover to the 5 V boost, source current, hold-up during the switch | §3.3 |
 | S-4 | Battery board feeding BUS_V during a mains failure (PWR-4) | §3.3 |
+| S-7 | Keying: the LoRa battery board (VCHG / VSYS) must not fit a 5V_BAT host, or all modules use one pin map (D-51) | §3.3 |
 | S-5 | 3V3 budget (about 0.25 A) against LDO dissipation; second buck if exceeded | §4.3 |
 | S-6 | Relay operation at a 5 V input or from USB: VIN_MON threshold | §4.3 |
 | D-34 | Stack-bus header part (single or dual row) | §1.1 |

@@ -13,7 +13,7 @@ This repo is the umbrella for all hardware of the Universal Controller family. I
 | `modules/wifi-ble/` | `UC-HW-WiFi-BLE` | ESP32-C6 module |
 | `modules/lora/` | `UC-HW-LoRa` | STM32WLE5 module |
 | `modules/battery-board/` | `UC-HW-Battery-Board` | Optional battery + charger board with its own 18650 holder |
-| `lib/` inside every module repo | `UC-HW-Lib` | Shared KiCad library, circuit blocks, templates, housing models, tools |
+| `lib/` inside every module repo | `UC-HW-Library` | Shared KiCad library, circuit blocks, templates, housing models, tools |
 
 Firmware lives in separate repos (`UniCon`). Hardware links to it by board revision and by the minimum firmware version in each hardware release note.
 
@@ -22,7 +22,7 @@ Firmware lives in separate repos (`UniCon`). Hardware links to it by board revis
 - **Requirements:** only in `docs/arch/docs/01_Requirements_PRD.md`.
 - **Specs every module must follow:** `docs/arch/docs/02_Specifications.md`. That covers the stack bus, the 4G UART link, the battery-board socket, the power stage and the enclosure family.
 - **Everything about one module:** that module's repo. That covers its design spec, schematics, PCBs, BOM, mechanical CAD and production guidelines.
-- **Parts, footprints, circuit blocks or housing models used by more than one module:** `UC-HW-Lib`.
+- **Parts, footprints, circuit blocks or housing models used by more than one module:** `UC-HW-Library`.
 - **Part selection, cost and owner-facing rules:** `docs/arch/CLAUDE.md`. Read it before choosing parts or quoting prices.
 
 ## Git
